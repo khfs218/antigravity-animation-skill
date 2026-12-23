@@ -248,6 +248,13 @@ def _normalize_sfx_kind(kind: str) -> str:
         "sub": "subtle_bass",
         "softclick": "soft_click",
         "subtlebass": "subtle_bass",
+        "key_click": "mech_click",
+        "noise_click": "mech_click",
+        "tick": "mech_click",
+        "high_click": "mech_click",
+        "sub_thump": "sub_impact",
+        "impact": "sub_impact",
+        "sub_impact_thump": "sub_impact",
     }.get(norm, norm)
 
 
@@ -257,15 +264,43 @@ def synth_sfx(kind: str, seed: int = 1) -> np.ndarray:
     rng = np.random.default_rng(seed)
 
     if kind == "whoosh":
-        dur = 0.34
+        dur = 0.42
         n = int(dur * SR)
         t = np.arange(n, dtype=np.float32) / SR
         noise = rng.normal(0.0, 1.0, n).astype(np.float32)
-        air = one_pole_lowpass(noise, 1800) - one_pole_lowpass(noise, 240)
-        body = one_pole_lowpass(noise, 520) - one_pole_lowpass(noise, 120)
-        env = np.sin(np.pi * (t / dur)) ** 1.55
-        fade = np.minimum(1.0, np.minimum(t / 0.012, (dur - t) / 0.025))
-        return ((air * 0.85 + body * 0.55) * env * fade).astype(np.float32)
+        air = one_pole_lowpass(noise, 1650) - one_pole_lowpass(noise, 260)
+        body = one_pole_lowpass(noise, 460) - one_pole_lowpass(noise, 110)
+        env = np.sin(np.pi * (t / dur)) ** 1.65
+        fade = np.minimum(1.0, np.minimum(t / 0.018, (dur - t) / 0.038))
+        return ((air * 0.80 + body * 0.58) * env * fade).astype(np.float32)
+
+    if kind == "mech_click":
+        # Crisp 19ms high-passed noise mechanical click (zero sine tone!)
+        dur = 0.019
+        n = int(dur * SR)
+        t = np.arange(n, dtype=np.float32) / SR
+        noise = rng.normal(0.0, 1.0, n).astype(np.float32)
+        hp = noise - one_pole_lowpass(noise, 1900)
+        hp = hp - one_pole_lowpass(hp, 1200)
+        # Tight band ceiling so it feels tactile and sharp without harsh hiss
+        click = one_pole_lowpass(hp, 6400)
+        env = np.exp(-t * 210.0) * np.minimum(1.0, t / 0.0012)
+        fade_out = np.minimum(1.0, (dur - t) / 0.0035)
+        return (click * env * fade_out * 0.72).astype(np.float32)
+
+    if kind == "sub_impact":
+        # Deep cinematic sub-bass impact thump (78Hz -> 34Hz) + subtle muted air transient
+        dur = 0.62
+        n = int(dur * SR)
+        t = np.arange(n, dtype=np.float32) / SR
+        freq = 34.0 + 46.0 * np.exp(-t * 14.5)
+        phase = 2.0 * np.pi * np.cumsum(freq) / SR
+        sub = np.sin(phase) * np.exp(-t * 5.4)
+        attack = np.minimum(1.0, t / 0.008)
+        transient = one_pole_lowpass(rng.normal(0.0, 0.35, n).astype(np.float32), 280) * np.exp(-t * 48.0)
+        fade_out = np.minimum(1.0, (dur - t) / 0.08)
+        sig = np.tanh((sub * 0.92 + transient * 0.45) * 1.2)
+        return (sig * attack * fade_out * 0.78).astype(np.float32)
 
     if kind == "pop":
         dur = 0.11
@@ -405,6 +440,24 @@ def generate_ambient_bed(dur_sec: float) -> np.ndarray:
     return (chord * swell * fade * 0.045).astype(np.float32)
 
 
+def generate_sub_ambient_pad(dur_sec: float, seed: int = 7) -> np.ndarray:
+    """Very subtle dark cinematic low sub-bass ambient pad (prevents dead silence, zero harsh sine whine)."""
+    n = int(dur_sec * SR)
+    t = np.arange(n, dtype=np.float32) / SR
+    rng = np.random.default_rng(seed)
+    # Slow breathing detuned low drone around G1 (49 Hz) + D2 (73.4 Hz) + faint dark filtered room air
+    drone = (
+        0.58 * np.sin(2 * np.pi * 49.00 * t)
+        + 0.24 * np.sin(2 * np.pi * 49.35 * t)
+        + 0.18 * np.sin(2 * np.pi * 73.42 * t)
+    )
+    drone = np.tanh(drone * 1.15)
+    air = one_pole_lowpass(rng.normal(0.0, 1.0, n).astype(np.float32), 210)
+    swell = 0.68 + 0.32 * np.sin(2 * np.pi * 0.14 * t - 0.5)
+    fade = np.minimum(1.0, np.minimum(t / 0.85, (dur_sec - t) / 1.1))
+    return ((drone * 0.76 + air * 0.45) * swell * fade * 0.08).astype(np.float32)
+
+
 def load_sfx_clip(kind: str, seed: int, use_yt: bool, cache_dir: Path, timeout_sec: int) -> tuple[np.ndarray, str]:
     kind = _normalize_sfx_kind(kind)
     if use_yt:
@@ -467,6 +520,7 @@ def main() -> None:
     parser.add_argument("project_dir", help="Project directory")
     parser.add_argument("--no-voice", action="store_true", help="SFX-only mode (no voice.wav required); synthesizes clean numpy SFX into master_audio.wav")
     parser.add_argument("--duration", type=float, default=None, help="Optional duration override in seconds for --no-voice mode")
+    parser.add_argument("--sub-pad", action="store_true", help="Use subtle cinematic low sub-bass ambient pad instead of silence/acoustic bed")
     parser.add_argument("--no-bed", action="store_true", help="Disable background music bed")
     parser.add_argument("--no-yt", action="store_true", help="Offline mode: skip yt-dlp and use fast DSP audio")
     parser.add_argument("--bgm-file", help="Optional custom local background music MP3/WAV path")
@@ -507,6 +561,8 @@ def main() -> None:
     target_sfx_rms = voice_rms * args.sfx_level
     if args.bgm_level is not None:
         bgm_ratio = args.bgm_level
+    elif args.sub_pad:
+        bgm_ratio = 0.14
     elif args.no_voice and not args.bgm_file:
         bgm_ratio = 0.0
     else:
@@ -521,8 +577,9 @@ def main() -> None:
         t_sec = float(ev.get("time", 0.0))
         ev_gain = float(ev.get("gain", 0.45))
 
-        if kind not in sfx_cache:
-            sfx_cache[kind] = load_sfx_clip(kind, 100 + i, use_yt, cache_dir, args.yt_timeout)
+        # Generate fresh noise seed per mechanical click so typing sounds natural and non-robotic
+        if kind == "mech_click" or kind not in sfx_cache:
+            sfx_cache[kind] = load_sfx_clip(kind, 100 + i * 17, use_yt, cache_dir, args.yt_timeout)
         clip, src = sfx_cache[kind]
 
         masked = False if args.no_voice else overlaps_word(t_sec, words)
@@ -553,6 +610,13 @@ def main() -> None:
     actual_bgm_rms = 0.0
     if args.no_bed or bgm_ratio <= 0:
         bed = np.zeros_like(voice)
+    elif args.sub_pad:
+        raw_bed = generate_sub_ambient_pad(dur_sec)
+        bgm_source = "dsp-sub-pad"
+        raw_rms = max(1e-5, float(np.sqrt(np.mean(raw_bed ** 2))))
+        target_bgm_rms = voice_rms * bgm_ratio
+        bed = (raw_bed * (target_bgm_rms / raw_rms)).astype(np.float32)
+        actual_bgm_rms = float(np.sqrt(np.mean(bed ** 2)))
     else:
         bgm_file = Path(args.bgm_file).resolve() if args.bgm_file else None
         raw_bed, bgm_source = load_bgm_bed(
@@ -575,8 +639,8 @@ def main() -> None:
     master_wav = project_dir / "master_audio.wav"
     write_wav_mono(raw_mix, pre_master, SR)
 
-    # Avoid loudnorm pumping on sparse SFX-only silence beds; cap peak cleanly at -1 dBTP instead.
-    af_chain = "alimiter=limit=0.89:attack=5:release=60" if (args.no_voice and bgm_ratio <= 0) else "loudnorm=I=-14:TP=-1.0:LRA=7"
+    # Avoid loudnorm pumping on sparse SFX-only beds / subtle sub-pads; cap peak cleanly at -1 dBTP instead.
+    af_chain = "alimiter=limit=0.89:attack=5:release=60" if (args.no_voice and (bgm_ratio <= 0 or args.sub_pad)) else "loudnorm=I=-14:TP=-1.0:LRA=7"
     subprocess.run(
         [
             "ffmpeg", "-y", "-loglevel", "error",

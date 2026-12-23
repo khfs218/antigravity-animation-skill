@@ -1,0 +1,163 @@
+{
+  "title": "موشن جرافيك من هاتفك بدون كمبيوتر",
+  "slug": "github_antigravity_guide",
+  "output_name": "github_antigravity_guide",
+  "output_format": "mp4",
+  "language": "ar",
+  "direction": "rtl",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "fallback_duration_sec": 24.0,
+  "captions": false,
+  "palette": {
+    "bgDark": "#02040a",
+    "bgLight": "#f8fafc",
+    "ink": "#e2e8f0",
+    "accent1": "#22d3ee",
+    "accent2": "#8b5cf6",
+    "danger": "#f43f5e",
+    "mint": "#10b981"
+  },
+  "beats": [
+    {
+      "id": "B1",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "جذب الانتباه فوراً بأن صناعة موشن جرافيك احترافي ممكنة من الهاتف بدون كمبيوتر.",
+      "visual_metaphor": "عنوان ضخم متوهج فوق هالة سماوية/بنفسجية/زمردية مع شارتين زجاجيتين لعلامتي X ناعمتين: بدون كمبيوتر وبدون After Effects.",
+      "narration": "موشن جرافيك احترافي من هاتفك فقط!",
+      "camera": { "move": "push_in", "zoom_start": 1.0, "zoom_end": 1.05 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.15, "desc": "Hero headline enters with snappy expo ease-out" },
+        { "at_sec": 1.15, "desc": "First glass badge bounces in (no PC)" },
+        { "at_sec": 1.45, "desc": "Second glass badge bounces in (no After Effects)" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.05, "kind": "sub_impact", "gain": 0.56 },
+        { "offset_sec": 0.12, "kind": "whoosh", "gain": 0.40 },
+        { "offset_sec": 1.18, "kind": "mech_click", "gain": 0.34 },
+        { "offset_sec": 1.46, "kind": "mech_click", "gain": 0.34 }
+      ]
+    },
+    {
+      "id": "B2",
+      "style": "collage-25d",
+      "shot_size": "close_up",
+      "comprehension_goal": "شرح الخطوة الأولى: نسخ مستودع المهارة إلى حساب GitHub.",
+      "visual_metaphor": "واجهة GitHub زجاجية لمستودع antigravity-animation-skill مع مؤشر مضيء يضغط زر Fork فيتحول للأخضر مع موجة نبض.",
+      "narration": "1. انسخ المهارة إلى حسابك في GitHub",
+      "camera": { "move": "pan_left", "zoom_start": 0.96, "zoom_end": 1.06 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.25, "desc": "Glass GitHub repo card zooms into view" },
+        { "at_sec": 1.10, "desc": "Glowing cursor moves toward Fork button" },
+        { "at_sec": 1.85, "desc": "Cursor clicks Fork with pulse ripple and emerald shift" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.52 },
+        { "offset_sec": 0.04, "kind": "sub_impact", "gain": 0.54 },
+        { "offset_sec": 1.84, "kind": "mech_click", "gain": 0.48 },
+        { "offset_sec": 1.90, "kind": "sub_impact", "gain": 0.38 }
+      ]
+    },
+    {
+      "id": "B3",
+      "style": "spatial-3d",
+      "shot_size": "wide",
+      "comprehension_goal": "توضيح الخطوة الثانية: ربط مستودع GitHub مباشرة بـ Antigravity السحابي.",
+      "visual_metaphor": "أيقونة GitHub متصلة بخط طاقة نابض مع أيقونة Antigravity وبطاقة اختيار مفعّلة وزر Continue in Remote متوهج.",
+      "narration": "2. اربط المستودع بـ Antigravity السحابي",
+      "camera": { "move": "pull_out", "zoom_start": 1.08, "zoom_end": 1.0 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.30, "desc": "GitHub and Antigravity nodes connect with luminous pulse" },
+        { "at_sec": 1.35, "desc": "Repo selection card activates with blue checkmark" },
+        { "at_sec": 2.30, "desc": "Continue in Remote button illuminates" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.52 },
+        { "offset_sec": 0.04, "kind": "sub_impact", "gain": 0.52 },
+        { "offset_sec": 1.38, "kind": "mech_click", "gain": 0.40 },
+        { "offset_sec": 2.32, "kind": "mech_click", "gain": 0.38 }
+      ]
+    },
+    {
+      "id": "B4",
+      "style": "collage-25d",
+      "shot_size": "medium",
+      "comprehension_goal": "عرض تجهيز البيئة السحابية بخط Cairo ودعم العربية وFFmpeg والمؤثرات.",
+      "visual_metaphor": "طرفية زجاجية مائلة بزاوية 3D يظهر فيها 3 سطور متتالية مع علامات صح خضراء متوهجة.",
+      "narration": "3. جهّز السحابة بأمر واحد",
+      "camera": { "move": "push_in", "zoom_start": 0.98, "zoom_end": 1.05 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.35, "desc": "Line 1 checks FFmpeg installed" },
+        { "at_sec": 1.05, "desc": "Line 2 enables Cairo RTL Arabic" },
+        { "at_sec": 1.75, "desc": "Line 3 activates auto SFX generation" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.52 },
+        { "offset_sec": 0.04, "kind": "sub_impact", "gain": 0.52 },
+        { "offset_sec": 0.40, "kind": "mech_click", "gain": 0.42 },
+        { "offset_sec": 1.10, "kind": "mech_click", "gain": 0.42 },
+        { "offset_sec": 1.80, "kind": "mech_click", "gain": 0.45 }
+      ]
+    },
+    {
+      "id": "B5",
+      "style": "spatial-3d",
+      "shot_size": "close_up",
+      "comprehension_goal": "توضيح سهولة توليد وتصدير الفيديو عبر برومبت واحد وريندر سحابي.",
+      "visual_metaphor": "مربع إدخال زجاجي يكتب الأمر ثم زر الإرسال ينفجر إلى شريط تقدم من 0% إلى 100% بعنوان Rendering MP4 in Cloud.",
+      "narration": "4. اكتب فكرتك ودع السحابة تصدّر الفيديو",
+      "camera": { "move": "pan_right", "zoom_start": 1.0, "zoom_end": 1.04 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.25, "desc": "RTL prompt typing starts inside frosted glass input" },
+        { "at_sec": 1.82, "desc": "Send button pressed and bursts into progress bar" },
+        { "at_sec": 2.05, "desc": "Progress bar fills rapidly from 0% to 100%" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.52 },
+        { "offset_sec": 0.04, "kind": "sub_impact", "gain": 0.52 },
+        { "offset_sec": 0.30, "kind": "mech_click", "gain": 0.28 },
+        { "offset_sec": 0.44, "kind": "mech_click", "gain": 0.25 },
+        { "offset_sec": 0.58, "kind": "mech_click", "gain": 0.27 },
+        { "offset_sec": 0.72, "kind": "mech_click", "gain": 0.24 },
+        { "offset_sec": 0.86, "kind": "mech_click", "gain": 0.28 },
+        { "offset_sec": 1.02, "kind": "mech_click", "gain": 0.25 },
+        { "offset_sec": 1.18, "kind": "mech_click", "gain": 0.26 },
+        { "offset_sec": 1.34, "kind": "mech_click", "gain": 0.24 },
+        { "offset_sec": 1.50, "kind": "mech_click", "gain": 0.28 },
+        { "offset_sec": 1.66, "kind": "mech_click", "gain": 0.26 },
+        { "offset_sec": 1.86, "kind": "mech_click", "gain": 0.48 },
+        { "offset_sec": 1.90, "kind": "sub_impact", "gain": 0.46 },
+        { "offset_sec": 3.60, "kind": "mech_click", "gain": 0.40 }
+      ]
+    },
+    {
+      "id": "B6",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "إتمام الرحلة برفع الفيديو وتحميله مباشرة للهاتف مع دعوة حفظ وتجربة.",
+      "visual_metaphor": "بطاقة exports/video.mp4 تتدفق عبر أيقونة Download Raw إلى هاتف بعلامة صح خضراء ثم تندمج في بطاقة ختامية بلمعان ضوئي مائل.",
+      "narration": "5. ارفع لـ GitHub وحمّل الفيديو لهاتفك",
+      "camera": { "move": "push_in", "zoom_start": 1.03, "zoom_end": 1.0 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.25, "desc": "exports/video.mp4 card glides toward Download Raw icon" },
+        { "at_sec": 1.25, "desc": "Transfer completes into smartphone with green checkmark" },
+        { "at_sec": 2.50, "desc": "Elements merge into outro glass card with diagonal light sweep" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.52 },
+        { "offset_sec": 0.04, "kind": "sub_impact", "gain": 0.52 },
+        { "offset_sec": 1.32, "kind": "mech_click", "gain": 0.44 },
+        { "offset_sec": 2.48, "kind": "whoosh", "gain": 0.56 },
+        { "offset_sec": 2.52, "kind": "sub_impact", "gain": 0.62 },
+        { "offset_sec": 3.12, "kind": "mech_click", "gain": 0.34 }
+      ]
+    }
+  ]
+}

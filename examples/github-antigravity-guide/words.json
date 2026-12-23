@@ -1,0 +1,20 @@
+[
+  { "word": "موشن", "start": 0.05, "end": 0.85, "beat_id": "B1" },
+  { "word": "جرافيك", "start": 0.85, "end": 1.75, "beat_id": "B1" },
+  { "word": "هاتفك", "start": 1.75, "end": 3.20, "beat_id": "B1" },
+  { "word": "انسخ", "start": 3.5667, "end": 4.90, "beat_id": "B2" },
+  { "word": "المهارة", "start": 4.90, "end": 6.10, "beat_id": "B2" },
+  { "word": "GitHub", "start": 6.10, "end": 7.30, "beat_id": "B2" },
+  { "word": "اربط", "start": 7.5667, "end": 8.80, "beat_id": "B3" },
+  { "word": "المستودع", "start": 8.80, "end": 10.10, "beat_id": "B3" },
+  { "word": "Antigravity", "start": 10.10, "end": 11.30, "beat_id": "B3" },
+  { "word": "جهّز", "start": 11.5667, "end": 12.80, "beat_id": "B4" },
+  { "word": "السحابة", "start": 12.80, "end": 14.10, "beat_id": "B4" },
+  { "word": "واحد", "start": 14.10, "end": 15.30, "beat_id": "B4" },
+  { "word": "اكتب", "start": 15.5667, "end": 16.90, "beat_id": "B5" },
+  { "word": "فكرتك", "start": 16.90, "end": 18.20, "beat_id": "B5" },
+  { "word": "الفيديو", "start": 18.20, "end": 19.30, "beat_id": "B5" },
+  { "word": "ارفع", "start": 19.5667, "end": 20.90, "beat_id": "B6" },
+  { "word": "حمّل", "start": 20.90, "end": 22.10, "beat_id": "B6" },
+  { "word": "الآن", "start": 22.10, "end": 23.80, "beat_id": "B6" }
+]

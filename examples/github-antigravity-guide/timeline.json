@@ -1,0 +1,667 @@
+{
+  "title": "\u0645\u0648\u0634\u0646 \u062c\u0631\u0627\u0641\u064a\u0643 \u0645\u0646 \u0647\u0627\u062a\u0641\u0643 \u0628\u062f\u0648\u0646 \u0643\u0645\u0628\u064a\u0648\u062a\u0631",
+  "slug": "github_antigravity_guide",
+  "output_name": "github_antigravity_guide",
+  "output_format": "mp4",
+  "template_id": "custom",
+  "palette_id": "custom",
+  "stage_world": "custom",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_sec": 24.0,
+  "total_frames": 720,
+  "captions": false,
+  "caption_max_words": 3,
+  "palette": {
+    "bgDark": "#02040a",
+    "bgLight": "#f8fafc",
+    "ink": "#e2e8f0",
+    "accent1": "#22d3ee",
+    "accent2": "#8b5cf6",
+    "danger": "#f43f5e",
+    "mint": "#10b981"
+  },
+  "assets": {},
+  "beats": [
+    {
+      "id": "B1",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "\u062c\u0630\u0628 \u0627\u0644\u0627\u0646\u062a\u0628\u0627\u0647 \u0641\u0648\u0631\u0627\u064b \u0628\u0623\u0646 \u0635\u0646\u0627\u0639\u0629 \u0645\u0648\u0634\u0646 \u062c\u0631\u0627\u0641\u064a\u0643 \u0627\u062d\u062a\u0631\u0627\u0641\u064a \u0645\u0645\u0643\u0646\u0629 \u0645\u0646 \u0627\u0644\u0647\u0627\u062a\u0641 \u0628\u062f\u0648\u0646 \u0643\u0645\u0628\u064a\u0648\u062a\u0631.",
+      "visual_metaphor": "\u0639\u0646\u0648\u0627\u0646 \u0636\u062e\u0645 \u0645\u062a\u0648\u0647\u062c \u0641\u0648\u0642 \u0647\u0627\u0644\u0629 \u0633\u0645\u0627\u0648\u064a\u0629/\u0628\u0646\u0641\u0633\u062c\u064a\u0629/\u0632\u0645\u0631\u062f\u064a\u0629 \u0645\u0639 \u0634\u0627\u0631\u062a\u064a\u0646 \u0632\u062c\u0627\u062c\u064a\u062a\u064a\u0646 \u0644\u0639\u0644\u0627\u0645\u062a\u064a X \u0646\u0627\u0639\u0645\u062a\u064a\u0646: \u0628\u062f\u0648\u0646 \u0643\u0645\u0628\u064a\u0648\u062a\u0631 \u0648\u0628\u062f\u0648\u0646 After Effects.",
+      "narration": "\u0645\u0648\u0634\u0646 \u062c\u0631\u0627\u0641\u064a\u0643 \u0627\u062d\u062a\u0631\u0627\u0641\u064a \u0645\u0646 \u0647\u0627\u062a\u0641\u0643 \u0641\u0642\u0637!",
+      "camera": {
+        "move": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.05
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.15,
+          "desc": "Hero headline enters with snappy expo ease-out"
+        },
+        {
+          "at_sec": 1.15,
+          "desc": "First glass badge bounces in (no PC)"
+        },
+        {
+          "at_sec": 1.45,
+          "desc": "Second glass badge bounces in (no After Effects)"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.05,
+          "kind": "sub_impact",
+          "gain": 0.56
+        },
+        {
+          "offset_sec": 0.12,
+          "kind": "whoosh",
+          "gain": 0.4
+        },
+        {
+          "offset_sec": 1.18,
+          "kind": "mech_click",
+          "gain": 0.34
+        },
+        {
+          "offset_sec": 1.46,
+          "kind": "mech_click",
+          "gain": 0.34
+        }
+      ],
+      "start_frame": 0,
+      "start_sec": 0.0,
+      "end_frame": 105,
+      "end_sec": 3.5
+    },
+    {
+      "id": "B2",
+      "style": "collage-25d",
+      "shot_size": "close_up",
+      "comprehension_goal": "\u0634\u0631\u062d \u0627\u0644\u062e\u0637\u0648\u0629 \u0627\u0644\u0623\u0648\u0644\u0649: \u0646\u0633\u062e \u0645\u0633\u062a\u0648\u062f\u0639 \u0627\u0644\u0645\u0647\u0627\u0631\u0629 \u0625\u0644\u0649 \u062d\u0633\u0627\u0628 GitHub.",
+      "visual_metaphor": "\u0648\u0627\u062c\u0647\u0629 GitHub \u0632\u062c\u0627\u062c\u064a\u0629 \u0644\u0645\u0633\u062a\u0648\u062f\u0639 antigravity-animation-skill \u0645\u0639 \u0645\u0624\u0634\u0631 \u0645\u0636\u064a\u0621 \u064a\u0636\u063a\u0637 \u0632\u0631 Fork \u0641\u064a\u062a\u062d\u0648\u0644 \u0644\u0644\u0623\u062e\u0636\u0631 \u0645\u0639 \u0645\u0648\u062c\u0629 \u0646\u0628\u0636.",
+      "narration": "1. \u0627\u0646\u0633\u062e \u0627\u0644\u0645\u0647\u0627\u0631\u0629 \u0625\u0644\u0649 \u062d\u0633\u0627\u0628\u0643 \u0641\u064a GitHub",
+      "camera": {
+        "move": "pan_left",
+        "zoom_start": 0.96,
+        "zoom_end": 1.06
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.25,
+          "desc": "Glass GitHub repo card zooms into view"
+        },
+        {
+          "at_sec": 1.1,
+          "desc": "Glowing cursor moves toward Fork button"
+        },
+        {
+          "at_sec": 1.85,
+          "desc": "Cursor clicks Fork with pulse ripple and emerald shift"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.04,
+          "kind": "sub_impact",
+          "gain": 0.54
+        },
+        {
+          "offset_sec": 1.84,
+          "kind": "mech_click",
+          "gain": 0.48
+        },
+        {
+          "offset_sec": 1.9,
+          "kind": "sub_impact",
+          "gain": 0.38
+        }
+      ],
+      "start_frame": 105,
+      "start_sec": 3.5,
+      "end_frame": 225,
+      "end_sec": 7.5
+    },
+    {
+      "id": "B3",
+      "style": "spatial-3d",
+      "shot_size": "wide",
+      "comprehension_goal": "\u062a\u0648\u0636\u064a\u062d \u0627\u0644\u062e\u0637\u0648\u0629 \u0627\u0644\u062b\u0627\u0646\u064a\u0629: \u0631\u0628\u0637 \u0645\u0633\u062a\u0648\u062f\u0639 GitHub \u0645\u0628\u0627\u0634\u0631\u0629 \u0628\u0640 Antigravity \u0627\u0644\u0633\u062d\u0627\u0628\u064a.",
+      "visual_metaphor": "\u0623\u064a\u0642\u0648\u0646\u0629 GitHub \u0645\u062a\u0635\u0644\u0629 \u0628\u062e\u0637 \u0637\u0627\u0642\u0629 \u0646\u0627\u0628\u0636 \u0645\u0639 \u0623\u064a\u0642\u0648\u0646\u0629 Antigravity \u0648\u0628\u0637\u0627\u0642\u0629 \u0627\u062e\u062a\u064a\u0627\u0631 \u0645\u0641\u0639\u0651\u0644\u0629 \u0648\u0632\u0631 Continue in Remote \u0645\u062a\u0648\u0647\u062c.",
+      "narration": "2. \u0627\u0631\u0628\u0637 \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639 \u0628\u0640 Antigravity \u0627\u0644\u0633\u062d\u0627\u0628\u064a",
+      "camera": {
+        "move": "pull_out",
+        "zoom_start": 1.08,
+        "zoom_end": 1.0
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.3,
+          "desc": "GitHub and Antigravity nodes connect with luminous pulse"
+        },
+        {
+          "at_sec": 1.35,
+          "desc": "Repo selection card activates with blue checkmark"
+        },
+        {
+          "at_sec": 2.3,
+          "desc": "Continue in Remote button illuminates"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.04,
+          "kind": "sub_impact",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 1.38,
+          "kind": "mech_click",
+          "gain": 0.4
+        },
+        {
+          "offset_sec": 2.32,
+          "kind": "mech_click",
+          "gain": 0.38
+        }
+      ],
+      "start_frame": 225,
+      "start_sec": 7.5,
+      "end_frame": 345,
+      "end_sec": 11.5
+    },
+    {
+      "id": "B4",
+      "style": "collage-25d",
+      "shot_size": "medium",
+      "comprehension_goal": "\u0639\u0631\u0636 \u062a\u062c\u0647\u064a\u0632 \u0627\u0644\u0628\u064a\u0626\u0629 \u0627\u0644\u0633\u062d\u0627\u0628\u064a\u0629 \u0628\u062e\u0637 Cairo \u0648\u062f\u0639\u0645 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648FFmpeg \u0648\u0627\u0644\u0645\u0624\u062b\u0631\u0627\u062a.",
+      "visual_metaphor": "\u0637\u0631\u0641\u064a\u0629 \u0632\u062c\u0627\u062c\u064a\u0629 \u0645\u0627\u0626\u0644\u0629 \u0628\u0632\u0627\u0648\u064a\u0629 3D \u064a\u0638\u0647\u0631 \u0641\u064a\u0647\u0627 3 \u0633\u0637\u0648\u0631 \u0645\u062a\u062a\u0627\u0644\u064a\u0629 \u0645\u0639 \u0639\u0644\u0627\u0645\u0627\u062a \u0635\u062d \u062e\u0636\u0631\u0627\u0621 \u0645\u062a\u0648\u0647\u062c\u0629.",
+      "narration": "3. \u062c\u0647\u0651\u0632 \u0627\u0644\u0633\u062d\u0627\u0628\u0629 \u0628\u0623\u0645\u0631 \u0648\u0627\u062d\u062f",
+      "camera": {
+        "move": "push_in",
+        "zoom_start": 0.98,
+        "zoom_end": 1.05
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.35,
+          "desc": "Line 1 checks FFmpeg installed"
+        },
+        {
+          "at_sec": 1.05,
+          "desc": "Line 2 enables Cairo RTL Arabic"
+        },
+        {
+          "at_sec": 1.75,
+          "desc": "Line 3 activates auto SFX generation"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.04,
+          "kind": "sub_impact",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.4,
+          "kind": "mech_click",
+          "gain": 0.42
+        },
+        {
+          "offset_sec": 1.1,
+          "kind": "mech_click",
+          "gain": 0.42
+        },
+        {
+          "offset_sec": 1.8,
+          "kind": "mech_click",
+          "gain": 0.45
+        }
+      ],
+      "start_frame": 345,
+      "start_sec": 11.5,
+      "end_frame": 465,
+      "end_sec": 15.5
+    },
+    {
+      "id": "B5",
+      "style": "spatial-3d",
+      "shot_size": "close_up",
+      "comprehension_goal": "\u062a\u0648\u0636\u064a\u062d \u0633\u0647\u0648\u0644\u0629 \u062a\u0648\u0644\u064a\u062f \u0648\u062a\u0635\u062f\u064a\u0631 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0639\u0628\u0631 \u0628\u0631\u0648\u0645\u0628\u062a \u0648\u0627\u062d\u062f \u0648\u0631\u064a\u0646\u062f\u0631 \u0633\u062d\u0627\u0628\u064a.",
+      "visual_metaphor": "\u0645\u0631\u0628\u0639 \u0625\u062f\u062e\u0627\u0644 \u0632\u062c\u0627\u062c\u064a \u064a\u0643\u062a\u0628 \u0627\u0644\u0623\u0645\u0631 \u062b\u0645 \u0632\u0631 \u0627\u0644\u0625\u0631\u0633\u0627\u0644 \u064a\u0646\u0641\u062c\u0631 \u0625\u0644\u0649 \u0634\u0631\u064a\u0637 \u062a\u0642\u062f\u0645 \u0645\u0646 0% \u0625\u0644\u0649 100% \u0628\u0639\u0646\u0648\u0627\u0646 Rendering MP4 in Cloud.",
+      "narration": "4. \u0627\u0643\u062a\u0628 \u0641\u0643\u0631\u062a\u0643 \u0648\u062f\u0639 \u0627\u0644\u0633\u062d\u0627\u0628\u0629 \u062a\u0635\u062f\u0651\u0631 \u0627\u0644\u0641\u064a\u062f\u064a\u0648",
+      "camera": {
+        "move": "pan_right",
+        "zoom_start": 1.0,
+        "zoom_end": 1.04
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.25,
+          "desc": "RTL prompt typing starts inside frosted glass input"
+        },
+        {
+          "at_sec": 1.82,
+          "desc": "Send button pressed and bursts into progress bar"
+        },
+        {
+          "at_sec": 2.05,
+          "desc": "Progress bar fills rapidly from 0% to 100%"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.04,
+          "kind": "sub_impact",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.3,
+          "kind": "mech_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 0.44,
+          "kind": "mech_click",
+          "gain": 0.25
+        },
+        {
+          "offset_sec": 0.58,
+          "kind": "mech_click",
+          "gain": 0.27
+        },
+        {
+          "offset_sec": 0.72,
+          "kind": "mech_click",
+          "gain": 0.24
+        },
+        {
+          "offset_sec": 0.86,
+          "kind": "mech_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 1.02,
+          "kind": "mech_click",
+          "gain": 0.25
+        },
+        {
+          "offset_sec": 1.18,
+          "kind": "mech_click",
+          "gain": 0.26
+        },
+        {
+          "offset_sec": 1.34,
+          "kind": "mech_click",
+          "gain": 0.24
+        },
+        {
+          "offset_sec": 1.5,
+          "kind": "mech_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 1.66,
+          "kind": "mech_click",
+          "gain": 0.26
+        },
+        {
+          "offset_sec": 1.86,
+          "kind": "mech_click",
+          "gain": 0.48
+        },
+        {
+          "offset_sec": 1.9,
+          "kind": "sub_impact",
+          "gain": 0.46
+        },
+        {
+          "offset_sec": 3.6,
+          "kind": "mech_click",
+          "gain": 0.4
+        }
+      ],
+      "start_frame": 465,
+      "start_sec": 15.5,
+      "end_frame": 585,
+      "end_sec": 19.5
+    },
+    {
+      "id": "B6",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "\u0625\u062a\u0645\u0627\u0645 \u0627\u0644\u0631\u062d\u0644\u0629 \u0628\u0631\u0641\u0639 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0648\u062a\u062d\u0645\u064a\u0644\u0647 \u0645\u0628\u0627\u0634\u0631\u0629 \u0644\u0644\u0647\u0627\u062a\u0641 \u0645\u0639 \u062f\u0639\u0648\u0629 \u062d\u0641\u0638 \u0648\u062a\u062c\u0631\u0628\u0629.",
+      "visual_metaphor": "\u0628\u0637\u0627\u0642\u0629 exports/video.mp4 \u062a\u062a\u062f\u0641\u0642 \u0639\u0628\u0631 \u0623\u064a\u0642\u0648\u0646\u0629 Download Raw \u0625\u0644\u0649 \u0647\u0627\u062a\u0641 \u0628\u0639\u0644\u0627\u0645\u0629 \u0635\u062d \u062e\u0636\u0631\u0627\u0621 \u062b\u0645 \u062a\u0646\u062f\u0645\u062c \u0641\u064a \u0628\u0637\u0627\u0642\u0629 \u062e\u062a\u0627\u0645\u064a\u0629 \u0628\u0644\u0645\u0639\u0627\u0646 \u0636\u0648\u0626\u064a \u0645\u0627\u0626\u0644.",
+      "narration": "5. \u0627\u0631\u0641\u0639 \u0644\u0640 GitHub \u0648\u062d\u0645\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0644\u0647\u0627\u062a\u0641\u0643",
+      "camera": {
+        "move": "push_in",
+        "zoom_start": 1.03,
+        "zoom_end": 1.0
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.25,
+          "desc": "exports/video.mp4 card glides toward Download Raw icon"
+        },
+        {
+          "at_sec": 1.25,
+          "desc": "Transfer completes into smartphone with green checkmark"
+        },
+        {
+          "at_sec": 2.5,
+          "desc": "Elements merge into outro glass card with diagonal light sweep"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 0.04,
+          "kind": "sub_impact",
+          "gain": 0.52
+        },
+        {
+          "offset_sec": 1.32,
+          "kind": "mech_click",
+          "gain": 0.44
+        },
+        {
+          "offset_sec": 2.48,
+          "kind": "whoosh",
+          "gain": 0.56
+        },
+        {
+          "offset_sec": 2.52,
+          "kind": "sub_impact",
+          "gain": 0.62
+        },
+        {
+          "offset_sec": 3.12,
+          "kind": "mech_click",
+          "gain": 0.34
+        }
+      ],
+      "start_frame": 585,
+      "start_sec": 19.5,
+      "end_frame": 720,
+      "end_sec": 24.0
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 0.05,
+      "kind": "sub_impact",
+      "gain": 0.56,
+      "source": "B1:cue"
+    },
+    {
+      "time": 0.12,
+      "kind": "whoosh",
+      "gain": 0.4,
+      "source": "B1:cue"
+    },
+    {
+      "time": 1.18,
+      "kind": "mech_click",
+      "gain": 0.34,
+      "source": "B1:cue"
+    },
+    {
+      "time": 1.46,
+      "kind": "mech_click",
+      "gain": 0.34,
+      "source": "B1:cue"
+    },
+    {
+      "time": 3.5,
+      "kind": "whoosh",
+      "gain": 0.52,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.54,
+      "kind": "sub_impact",
+      "gain": 0.54,
+      "source": "B2:cue"
+    },
+    {
+      "time": 5.34,
+      "kind": "mech_click",
+      "gain": 0.48,
+      "source": "B2:cue"
+    },
+    {
+      "time": 5.4,
+      "kind": "sub_impact",
+      "gain": 0.38,
+      "source": "B2:cue"
+    },
+    {
+      "time": 7.5,
+      "kind": "whoosh",
+      "gain": 0.52,
+      "source": "B3:cue"
+    },
+    {
+      "time": 7.54,
+      "kind": "sub_impact",
+      "gain": 0.52,
+      "source": "B3:cue"
+    },
+    {
+      "time": 8.879999999999999,
+      "kind": "mech_click",
+      "gain": 0.4,
+      "source": "B3:cue"
+    },
+    {
+      "time": 9.82,
+      "kind": "mech_click",
+      "gain": 0.38,
+      "source": "B3:cue"
+    },
+    {
+      "time": 11.5,
+      "kind": "whoosh",
+      "gain": 0.52,
+      "source": "B4:cue"
+    },
+    {
+      "time": 11.54,
+      "kind": "sub_impact",
+      "gain": 0.52,
+      "source": "B4:cue"
+    },
+    {
+      "time": 11.9,
+      "kind": "mech_click",
+      "gain": 0.42,
+      "source": "B4:cue"
+    },
+    {
+      "time": 12.6,
+      "kind": "mech_click",
+      "gain": 0.42,
+      "source": "B4:cue"
+    },
+    {
+      "time": 13.3,
+      "kind": "mech_click",
+      "gain": 0.45,
+      "source": "B4:cue"
+    },
+    {
+      "time": 15.5,
+      "kind": "whoosh",
+      "gain": 0.52,
+      "source": "B5:cue"
+    },
+    {
+      "time": 15.54,
+      "kind": "sub_impact",
+      "gain": 0.52,
+      "source": "B5:cue"
+    },
+    {
+      "time": 15.8,
+      "kind": "mech_click",
+      "gain": 0.28,
+      "source": "B5:cue"
+    },
+    {
+      "time": 15.94,
+      "kind": "mech_click",
+      "gain": 0.25,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.08,
+      "kind": "mech_click",
+      "gain": 0.27,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.22,
+      "kind": "mech_click",
+      "gain": 0.24,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.36,
+      "kind": "mech_click",
+      "gain": 0.28,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.52,
+      "kind": "mech_click",
+      "gain": 0.25,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.68,
+      "kind": "mech_click",
+      "gain": 0.26,
+      "source": "B5:cue"
+    },
+    {
+      "time": 16.84,
+      "kind": "mech_click",
+      "gain": 0.24,
+      "source": "B5:cue"
+    },
+    {
+      "time": 17.0,
+      "kind": "mech_click",
+      "gain": 0.28,
+      "source": "B5:cue"
+    },
+    {
+      "time": 17.16,
+      "kind": "mech_click",
+      "gain": 0.26,
+      "source": "B5:cue"
+    },
+    {
+      "time": 17.36,
+      "kind": "mech_click",
+      "gain": 0.48,
+      "source": "B5:cue"
+    },
+    {
+      "time": 17.4,
+      "kind": "sub_impact",
+      "gain": 0.46,
+      "source": "B5:cue"
+    },
+    {
+      "time": 19.1,
+      "kind": "mech_click",
+      "gain": 0.4,
+      "source": "B5:cue"
+    },
+    {
+      "time": 19.5,
+      "kind": "whoosh",
+      "gain": 0.52,
+      "source": "B6:cue"
+    },
+    {
+      "time": 19.54,
+      "kind": "sub_impact",
+      "gain": 0.52,
+      "source": "B6:cue"
+    },
+    {
+      "time": 20.82,
+      "kind": "mech_click",
+      "gain": 0.44,
+      "source": "B6:cue"
+    },
+    {
+      "time": 21.98,
+      "kind": "whoosh",
+      "gain": 0.56,
+      "source": "B6:cue"
+    },
+    {
+      "time": 22.02,
+      "kind": "sub_impact",
+      "gain": 0.62,
+      "source": "B6:cue"
+    },
+    {
+      "time": 22.62,
+      "kind": "mech_click",
+      "gain": 0.34,
+      "source": "B6:cue"
+    }
+  ],
+  "language": "ar",
+  "direction": "rtl"
+}
