@@ -15,6 +15,28 @@ export const STYLE_IDS = [
   'spatial-3d',
 ];
 
+export const ARABIC_RE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+
+/** Return true when text contains Arabic/RTL script or explicitRtl is true. */
+export function isRtlText(text, explicitRtl = null) {
+  if (typeof explicitRtl === 'boolean') return explicitRtl;
+  return ARABIC_RE.test(String(text || ''));
+}
+
+/** Prefer Cairo when Arabic script is present, keeping Cairo as a fallback for mixed text. */
+export function resolveFontFamily(text, explicitFamily = null) {
+  if (explicitFamily) return explicitFamily;
+  return isRtlText(text)
+    ? '"Cairo", Inter, system-ui, sans-serif'
+    : 'Inter, "Cairo", system-ui, sans-serif';
+}
+
+/** Skip uppercasing for RTL/Arabic strings so mixed glyphs stay clean. */
+export function formatCase(text, rtl = false) {
+  const s = String(text ?? '');
+  return rtl ? s : s.toUpperCase();
+}
+
 /** Draw rounded rectangle helper with optional shadow and border. */
 export function drawRoundedBox(ctx, x, y, w, h, r = 16, opts = {}) {
   const { fill = null, stroke = null, lineWidth = 2, shadow = null } = opts;
@@ -362,11 +384,13 @@ export function drawStorybookStage(ctx, w, h, tSec, opts = {}) {
   ctx.fillRect(0, horizonY, w, 46);
 
   if (chapterTag) {
-    ctx.font = '700 20px Georgia, serif';
+    const rtl = isRtlText(chapterTag, opts.rtl);
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    ctx.font = rtl ? '700 22px "Cairo", Georgia, serif' : '700 20px Georgia, serif';
     ctx.fillStyle = 'rgba(252, 245, 232, 0.72)';
-    ctx.textAlign = 'left';
+    ctx.textAlign = rtl ? 'right' : 'left';
     ctx.textBaseline = 'top';
-    ctx.fillText(chapterTag.toUpperCase(), 38, 34);
+    ctx.fillText(formatCase(chapterTag, rtl), rtl ? w - 38 : 38, 34);
   }
 
   ctx.restore();
@@ -463,21 +487,28 @@ export function drawDocumentaryStage(ctx, w, h, tSec, opts = {}) {
   }
 
   if (dateTag) {
-    const label = String(dateTag).toUpperCase();
+    const rtl = isRtlText(dateTag, opts.rtl);
+    const label = formatCase(dateTag, rtl);
     const isPortrait = h > w;
-    ctx.font = '700 18px "JetBrains Mono", "Courier New", monospace';
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    ctx.font = rtl
+      ? '700 20px "Cairo", sans-serif'
+      : '700 18px "JetBrains Mono", "Courier New", monospace';
     const tw = ctx.measureText(label).width;
-    const tagX = isPortrait ? 72 : mPadX + 18;
+    const tagW = tw + 26;
+    const tagX = rtl
+      ? (isPortrait ? w - 72 - tagW : w - mPadX - 18 - tagW)
+      : (isPortrait ? 72 : mPadX + 18);
     const tagY = isPortrait ? 156 : barH + 34;
-    drawRoundedBox(ctx, tagX, tagY, tw + 26, 32, 4, {
+    drawRoundedBox(ctx, tagX, tagY, tagW, 34, 4, {
       fill: 'rgba(12, 14, 18, 0.78)',
       stroke: colorWithAlpha(accent, 0.65),
       lineWidth: 1.5,
     });
     ctx.fillStyle = accent;
-    ctx.textAlign = 'left';
+    ctx.textAlign = rtl ? 'right' : 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(label, tagX + 13, tagY + 16);
+    ctx.fillText(label, rtl ? tagX + tagW - 13 : tagX + 13, tagY + 17);
   }
 
   ctx.restore();
@@ -487,14 +518,15 @@ export function drawDocumentaryStage(ctx, w, h, tSec, opts = {}) {
   };
 }
 
-/** Animated documentary lower-third nameplate / context callout (safe-zone aware). */
+/** Animated documentary lower-third nameplate / context callout (safe-zone & RTL aware). */
 export function drawDocumentaryLowerThird(ctx, w, h, title, subtitle = '', progress = 1, opts = {}) {
   const p = clamp(progress, 0, 1);
   if (p <= 0.02 || !title) return;
 
   const isPortrait = h > w;
+  const rtl = isRtlText(`${title} ${subtitle}`, opts.rtl);
   const {
-    x = isPortrait ? 72 : 96,
+    x = rtl ? (isPortrait ? w - 72 : w - 96) : (isPortrait ? 72 : 96),
     y = isPortrait ? h - 430 : h - 230,
     accent = '#e2a84b',
     bg = 'rgba(12, 14, 18, 0.86)',
@@ -507,45 +539,60 @@ export function drawDocumentaryLowerThird(ctx, w, h, title, subtitle = '', progr
   const textE = EASING.settleSoft(clamp((p - 0.28) / 0.5));
 
   ctx.save();
-  const titleFont = isPortrait ? '700 34px Georgia, "Times New Roman", serif' : '700 38px Georgia, "Times New Roman", serif';
-  const subFont = isPortrait ? '600 20px Inter, system-ui, sans-serif' : '600 22px Inter, system-ui, sans-serif';
+  ctx.direction = rtl ? 'rtl' : 'ltr';
+  const titleFont = rtl
+    ? (isPortrait ? '800 34px "Cairo", sans-serif' : '800 38px "Cairo", sans-serif')
+    : (isPortrait ? '700 34px Georgia, "Times New Roman", serif' : '700 38px Georgia, "Times New Roman", serif');
+  const subFont = isPortrait
+    ? `600 20px ${resolveFontFamily(subtitle || title)}`
+    : `600 22px ${resolveFontFamily(subtitle || title)}`;
 
   ctx.font = titleFont;
   const titleW = ctx.measureText(title).width;
   ctx.font = subFont;
   const subW = subtitle ? ctx.measureText(subtitle).width : 0;
 
-  const maxCardW = w - x - (isPortrait ? 140 : 120);
+  const maxCardW = rtl
+    ? x - (isPortrait ? 140 : 120)
+    : w - x - (isPortrait ? 140 : 120);
   const cardW = Math.min(maxCardW, Math.max(280, Math.max(titleW, subW) + 54));
   const cardH = subtitle ? 96 : 64;
 
+  const barX = rtl ? x - 6 : x;
   ctx.fillStyle = accent;
-  ctx.fillRect(x, y, 6, cardH * barE);
+  ctx.fillRect(barX, y, 6, cardH * barE);
 
   if (cardE > 0.01) {
     ctx.save();
+    const innerW = (cardW - 6) * cardE;
+    const cardLeft = rtl ? barX - (cardW - 6) : x + 6;
     ctx.beginPath();
-    ctx.rect(x + 6, y, (cardW - 6) * cardE, cardH);
+    if (rtl) {
+      ctx.rect(barX - innerW, y, innerW, cardH);
+    } else {
+      ctx.rect(cardLeft, y, innerW, cardH);
+    }
     ctx.clip();
 
     ctx.fillStyle = bg;
-    ctx.fillRect(x + 6, y, cardW - 6, cardH);
+    ctx.fillRect(cardLeft, y, cardW - 6, cardH);
     ctx.strokeStyle = colorWithAlpha(accent, 0.32);
     ctx.lineWidth = 1.5;
-    ctx.strokeRect(x + 6, y, cardW - 6, cardH);
+    ctx.strokeRect(cardLeft, y, cardW - 6, cardH);
 
     ctx.globalAlpha = textE;
     const textShift = lerp(18, 0, textE);
+    const textX = rtl ? barX - 20 + textShift : x + 26 - textShift;
     ctx.fillStyle = titleColor;
     ctx.font = titleFont;
-    ctx.textAlign = 'left';
+    ctx.textAlign = rtl ? 'right' : 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(title, x + 26 - textShift, y + (subtitle ? 34 : cardH * 0.5));
+    ctx.fillText(title, textX, y + (subtitle ? 34 : cardH * 0.5));
 
     if (subtitle) {
       ctx.fillStyle = subtitleColor;
       ctx.font = subFont;
-      ctx.fillText(subtitle, x + 26 - textShift, y + 68);
+      ctx.fillText(subtitle, textX, y + 68);
     }
     ctx.restore();
   }
@@ -724,8 +771,10 @@ export function drawAnimatedSplineChart(ctx, x, y, w, h, values, progress, opts 
 
     if (label && p > 0.6) {
       const lp = clamp((p - 0.6) / 0.35);
+      const rtl = isRtlText(label, opts.rtl);
       ctx.globalAlpha = lp;
-      ctx.font = '700 18px Inter, system-ui, sans-serif';
+      ctx.direction = rtl ? 'rtl' : 'ltr';
+      ctx.font = `700 18px ${resolveFontFamily(label)}`;
       const badgeW = Math.max(108, ctx.measureText(label).width + 26);
       const badgeX = clamp(tip.x - badgeW * 0.5, x, x + w - badgeW);
       drawRoundedBox(ctx, badgeX, tip.y - 52, badgeW, 34, 17, { fill: stroke });
@@ -817,8 +866,10 @@ export function drawSplitRealityStage(ctx, w, h, tSec, progress = 1, opts = {}) 
 
   // Corner pill labels
   const drawTag = (label, tx, ty, accent) => {
+    const rtl = isRtlText(label, opts.rtl);
     ctx.save();
-    ctx.font = '800 22px Inter, system-ui, sans-serif';
+    ctx.direction = rtl ? 'rtl' : 'ltr';
+    ctx.font = `800 22px ${resolveFontFamily(label)}`;
     const tw = ctx.measureText(label).width;
     ctx.fillStyle = colorWithAlpha(accent, 0.18);
     ctx.strokeStyle = accent;
@@ -854,13 +905,66 @@ export function drawHighlightedHeadline(ctx, text, cx, cy, progress, opts = {}) 
     highlightTextColor = '#0f172a',
     highlightWord = '',
     font = '800',
+    rtl: explicitRtl = null,
+    fontFamily: explicitFont = null,
   } = opts;
+  const rtl = isRtlText(text, explicitRtl);
+  const family = explicitFont || resolveFontFamily(text);
   ctx.save();
-  ctx.font = `${font} ${fontSize}px Inter, system-ui, sans-serif`;
+  ctx.direction = rtl ? 'rtl' : 'ltr';
+  ctx.font = `${font} ${fontSize}px ${family}`;
   ctx.textBaseline = 'middle';
 
-  const metrics = ctx.measureText(text);
-  const startX = cx - metrics.width * 0.5;
+  const totalW = ctx.measureText(text).width;
+  const sweep = EASING.entranceSharp(clamp(progress, 0, 1));
+
+  if (rtl) {
+    // Draw the full Arabic sentence unbroken so HarfBuzz keeps every ligature intact,
+    // and clip a second pass for the highlighter text-color contrast flip.
+    ctx.textAlign = 'center';
+    if (highlightWord && text.includes(highlightWord)) {
+      const idx = text.indexOf(highlightWord);
+      const before = text.slice(0, idx);
+      const after = text.slice(idx + highlightWord.length);
+      const wBefore = ctx.measureText(before).width;
+      const wAfter = ctx.measureText(after).width;
+      const wHi = ctx.measureText(highlightWord).width;
+      const hiRight = cx + totalW * 0.5 - wBefore;
+      const hiLeft = cx - totalW * 0.5 + wAfter;
+      const hiCenter = (hiLeft + hiRight) * 0.5;
+      const spanW = Math.max(wHi, hiRight - hiLeft);
+      const padX = Math.max(6, fontSize * 0.11);
+      const barH = fontSize * 1.16;
+      const fullBarW = spanW + padX * 2;
+      const barW = fullBarW * sweep;
+      const barLeft = hiCenter + fullBarW * 0.5 - barW;
+
+      ctx.fillStyle = highlightColor;
+      ctx.beginPath();
+      ctx.roundRect(barLeft, cy - barH * 0.5, barW, barH, 10);
+      ctx.fill();
+
+      ctx.fillStyle = textColor;
+      ctx.fillText(text, cx, cy);
+
+      if (sweep > 0.05) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.roundRect(barLeft, cy - barH * 0.5, barW, barH, 10);
+        ctx.clip();
+        ctx.fillStyle = highlightTextColor;
+        ctx.fillText(text, cx, cy);
+        ctx.restore();
+      }
+    } else {
+      ctx.fillStyle = textColor;
+      ctx.fillText(text, cx, cy);
+    }
+    ctx.restore();
+    return;
+  }
+
+  const startX = cx - totalW * 0.5;
   ctx.textAlign = 'left';
 
   if (highlightWord && text.includes(highlightWord)) {
@@ -869,7 +973,6 @@ export function drawHighlightedHeadline(ctx, text, cx, cy, progress, opts = {}) 
     const after = text.slice(idx + highlightWord.length);
     const wBefore = ctx.measureText(before).width;
     const wHi = ctx.measureText(highlightWord).width;
-    const sweep = EASING.entranceSharp(clamp(progress, 0, 1));
 
     // Draw highlighter swipe bar
     const padX = 12;
@@ -939,9 +1042,13 @@ export function drawSketchNode(ctx, x, y, w, h, label, progress, opts = {}) {
 
   drawRoughRect(ctx, 0, 0, w, h, { fill, stroke, lineWidth: 3.5, seed, progress: clamp(p * 1.4, 0, 1) });
   if (p > 0.28) {
+    const rtl = isRtlText(label, opts.rtl);
     ctx.globalAlpha = clamp((p - 0.28) / 0.35, 0, 1);
+    ctx.direction = rtl ? 'rtl' : 'ltr';
     ctx.fillStyle = textColor;
-    ctx.font = `700 ${fontSize}px "Comic Sans MS", "Segoe Print", cursive, sans-serif`;
+    ctx.font = rtl
+      ? `700 ${fontSize}px "Cairo", sans-serif`
+      : `700 ${fontSize}px "Comic Sans MS", "Segoe Print", cursive, sans-serif`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText(label, w * 0.5, h * 0.5);
@@ -1141,25 +1248,37 @@ export function drawCaptions(ctx, w, h, phrase, opts = {}) {
   const fontSize = opts.fontSize ?? (isPortrait ? 52 : 42);
   const activeColor = opts.activeColor || '#fbbf24';
   const baseColor = opts.baseColor || '#ffffff';
+  const combined = phrase.words.map((item) => item.word).join(' ');
+  const rtl = isRtlText(combined, opts.rtl);
+  const fontFamily = opts.fontFamily || resolveFontFamily(combined);
+  const fontWeight = opts.fontWeight ?? (rtl ? 800 : 900);
 
   ctx.save();
-  ctx.font = `900 ${fontSize}px Inter, system-ui, sans-serif`;
+  ctx.direction = rtl ? 'rtl' : 'ltr';
+  ctx.font = `${fontWeight} ${fontSize}px ${fontFamily}`;
   ctx.textBaseline = 'middle';
 
-  const gap = fontSize * 0.42;
-  const widths = phrase.words.map((item) => ctx.measureText(item.word.toUpperCase()).width);
-  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (phrase.words.length - 1);
-  let cursorX = w * 0.5 - totalW * 0.5;
+  const gap = fontSize * (rtl ? 0.36 : 0.42);
+  const labels = phrase.words.map((item) => formatCase(item.word, rtl));
+  const widths = labels.map((txt) => ctx.measureText(txt).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (labels.length - 1);
+  const maxW = w * 0.88;
+  const fitScale = totalW > maxW ? maxW / totalW : 1;
 
-  for (let i = 0; i < phrase.words.length; i++) {
-    const wordTxt = phrase.words[i].word.toUpperCase();
+  ctx.translate(w * 0.5, y);
+  if (fitScale < 1) ctx.scale(fitScale, fitScale);
+
+  let cursorX = rtl ? totalW * 0.5 : -totalW * 0.5;
+  for (let i = 0; i < labels.length; i++) {
+    const wordTxt = labels[i];
     const isActive = i === phrase.activeIndex;
     const wordW = widths[i];
-    const cx = cursorX + wordW * 0.5;
+    const cx = rtl ? cursorX - wordW * 0.5 : cursorX + wordW * 0.5;
 
     ctx.save();
-    ctx.translate(cx, y);
+    ctx.translate(cx, 0);
     if (isActive) ctx.scale(1.07, 1.07);
+    ctx.direction = rtl ? 'rtl' : 'ltr';
     ctx.textAlign = 'center';
     ctx.lineWidth = Math.max(6, fontSize * 0.16);
     ctx.lineJoin = 'round';
@@ -1169,7 +1288,7 @@ export function drawCaptions(ctx, w, h, phrase, opts = {}) {
     ctx.fillText(wordTxt, 0, 0);
     ctx.restore();
 
-    cursorX += wordW + gap;
+    cursorX += rtl ? -(wordW + gap) : (wordW + gap);
   }
   ctx.restore();
 }

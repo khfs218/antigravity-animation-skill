@@ -53,9 +53,12 @@ export class WordClock {
     };
   }
 
-  /** Find word entry inside an optional beat id, supporting substring/normalized match. */
+  /** Find word entry inside an optional beat id, supporting Unicode/Arabic and diacritic-insensitive match. */
   findWord(query, beatId = null, occurrence = 0) {
-    const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9']/g, '');
+    const norm = (s) => String(s || '')
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670]/g, '')
+      .replace(/[^\p{L}\p{N}']/gu, '');
     const target = norm(query);
     let hits = 0;
     for (const w of this.words) {
@@ -107,7 +110,7 @@ export class WordClock {
       const prev = current[current.length - 1];
       const gap = prev ? w.start - prev.end : 0;
       const beatChanged = prev && prev.beat_id !== w.beat_id;
-      const sentenceEnd = prev && /[.!?]$/.test(prev.word);
+      const sentenceEnd = prev && /[.!?؟]$/.test(prev.word);
       if (current.length >= maxWords || gap > 0.24 || beatChanged || sentenceEnd) {
         if (current.length) chunks.push(current);
         current = [w];

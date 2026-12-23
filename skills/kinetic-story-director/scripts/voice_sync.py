@@ -667,7 +667,9 @@ def reconcile_words_with_script(asr_words: list[dict[str, Any]], beats: list[dic
     # Merge split "a" + ".m." / "p" + ".m." tokens emitted by Whisper before diffing
     merged_asr: list[dict[str, Any]] = []
     i = 0
-    norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+    norm = lambda s: "".join(
+        c for c in re.sub(r"[\u064b-\u065f\u0670]", "", s.lower()) if c.isalnum()
+    )
     num_map = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"}
     while i < len(asr_words):
         cur = dict(asr_words[i])

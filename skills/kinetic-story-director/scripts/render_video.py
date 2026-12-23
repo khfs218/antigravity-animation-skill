@@ -163,19 +163,29 @@ def convert_video_format(mp4_path: Path, fmt: str, out_dir: Path, name_stem: str
     return target
 
 
-def run_full_render(page: Any, project_dir: Path, timeline: dict[str, Any], out_dir: Path, fmt: str | None = None, output_name: str | None = None) -> Path:
+def run_full_render(
+    page: Any,
+    project_dir: Path,
+    timeline: dict[str, Any],
+    out_dir: Path,
+    fmt: str | None = None,
+    output_name: str | None = None,
+    capture_format: str = "png",
+) -> Path:
     fps = int(timeline["fps"])
     w, h = int(timeline["width"]), int(timeline["height"])
     total_frames = int(timeline["total_frames"])
     stem = _safe_export_stem(output_name or timeline.get("output_name") or timeline.get("slug", "video"))
     export_fmt = (fmt or timeline.get("output_format") or "mp4").lower().lstrip(".")
+    cap_fmt = "jpeg" if capture_format.lower() in ("jpg", "jpeg") else "png"
+    in_vcodec = "mjpeg" if cap_fmt == "jpeg" else "png"
     silent_mp4 = out_dir / f"{stem}_silent.mp4"
     final_mp4 = out_dir / f"{stem}.mp4"
 
-    # Capture deterministic PNG stream piped directly to ffmpeg (zero 100GB temp bundles!)
+    # Capture deterministic image stream piped directly to ffmpeg (zero huge temp bundles)
     ff_cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
-        "-f", "image2pipe", "-vcodec", "png", "-r", str(fps),
+        "-f", "image2pipe", "-vcodec", in_vcodec, "-r", str(fps),
         "-i", "-",
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16", "-preset", "medium",
         str(silent_mp4),
@@ -184,10 +194,11 @@ def run_full_render(page: Any, project_dir: Path, timeline: dict[str, Any], out_
     assert proc.stdin is not None
 
     canvas_loc = page.locator("#stage")
+    shot_kwargs = {"type": "jpeg", "quality": 95} if cap_fmt == "jpeg" else {"type": "png"}
     for f in range(total_frames):
         page.evaluate(f"window.__RENDER_FRAME({f})")
-        png_bytes = canvas_loc.screenshot(type="png")
-        proc.stdin.write(png_bytes)
+        frame_bytes = canvas_loc.screenshot(**shot_kwargs)
+        proc.stdin.write(frame_bytes)
         if f % fps == 0 or f == total_frames - 1:
             print(f"[render_video] Rendered frame {f + 1}/{total_frames}", flush=True)
 
@@ -276,6 +287,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["serve", "stills", "motion-grid", "render"], default="stills")
     parser.add_argument("--format", choices=["mp4", "mov", "webm", "mkv", "gif"], help="Output container/format override")
     parser.add_argument("--output-name", help="Output video filename stem override")
+    parser.add_argument("--capture-format", choices=["png", "jpeg"], default="png", help="Intermediate frame pipe codec (jpeg q95 is ~8x faster for 60fps)")
     parser.add_argument("--no-history", action="store_true", help="Do not record completed render into history DB")
     parser.add_argument("--db", help="Optional custom SQLite history DB path")
     args = parser.parse_args()
@@ -310,7 +322,15 @@ def main() -> None:
             elif args.mode == "render":
                 run_stills(page, timeline, out_dir)
                 run_motion_grid(page, timeline, out_dir)
-                run_full_render(page, project_dir, timeline, out_dir, fmt=args.format, output_name=args.output_name)
+                run_full_render(
+                    page,
+                    project_dir,
+                    timeline,
+                    out_dir,
+                    fmt=args.format,
+                    output_name=args.output_name,
+                    capture_format=args.capture_format,
+                )
                 qa_path = out_dir / "render_qa.json"
                 if not args.no_history and qa_path.is_file() and json.loads(qa_path.read_text(encoding="utf-8")).get("passed"):
                     db_path = Path(args.db).resolve() if args.db else None

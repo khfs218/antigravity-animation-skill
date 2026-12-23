@@ -6,7 +6,7 @@
 
 import { clamp, lerp } from './math.js';
 import { colorWithAlpha } from './lighting.js';
-import { drawRoundedBox } from './styles.js';
+import { drawRoundedBox, isRtlText, resolveFontFamily } from './styles.js';
 
 /** Glowing lightbulb prop with animated radial rays for eureka / idea beats. */
 export function drawLightbulbProp(ctx, x, y, tSec, { scale = 1, lit = 1, color = '#fbbf24' } = {}) {
@@ -171,8 +171,10 @@ export function drawStopwatchProp(ctx, x, y, progress, { scale = 1, accent = '#3
   ctx.stroke();
 
   if (label) {
+    const rtl = isRtlText(label);
+    ctx.direction = rtl ? 'rtl' : 'ltr';
     ctx.fillStyle = labelColor;
-    ctx.font = '800 16px Inter, system-ui, sans-serif';
+    ctx.font = `800 16px ${resolveFontFamily(label)}`;
     ctx.textAlign = 'center';
     ctx.fillText(label, 0, 52);
   }
@@ -237,11 +239,13 @@ export function drawHourglassProp(ctx, x, y, progress, { scale = 1, sandColor = 
 }
 
 /** Crisp comic speech/thought pill anchored cleanly next to a character's head. */
-export function drawSpeechBubble(ctx, x, y, text, progress, { bg = '#ffffff', ink = '#1a1625', tailLeft = true } = {}) {
+export function drawSpeechBubble(ctx, x, y, text, progress, { bg = '#ffffff', ink = '#1a1625', tailLeft = true, rtl = null } = {}) {
   const p = clamp(progress, 0, 1);
   if (p <= 0.02) return;
+  const useRtl = isRtlText(text, rtl);
   ctx.save();
-  ctx.font = '800 28px Inter, system-ui, sans-serif';
+  ctx.direction = useRtl ? 'rtl' : 'ltr';
+  ctx.font = `800 28px ${resolveFontFamily(text)}`;
   const tw = Math.max(120, ctx.measureText(text).width + 44);
   const th = 58;
   ctx.translate(x, y);

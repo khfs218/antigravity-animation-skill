@@ -240,27 +240,65 @@ def fetch_yt_audio(
         return cached if cached.is_file() else None
 
 
+def _normalize_sfx_kind(kind: str) -> str:
+    norm = str(kind or "pop").strip().lower().replace("-", "_").replace(" ", "_")
+    return {
+        "bass": "subtle_bass",
+        "sub_bass": "subtle_bass",
+        "sub": "subtle_bass",
+        "softclick": "soft_click",
+        "subtlebass": "subtle_bass",
+    }.get(norm, norm)
+
+
 def synth_sfx(kind: str, seed: int = 1) -> np.ndarray:
-    """Clean procedural SFX synthesis fallback when offline or `--no-yt` is used."""
+    """Clean procedural numpy SFX synthesis (used offline, with `--no-yt`, or `--no-voice`)."""
+    kind = _normalize_sfx_kind(kind)
     rng = np.random.default_rng(seed)
 
     if kind == "whoosh":
-        dur = 0.28
+        dur = 0.34
         n = int(dur * SR)
         t = np.arange(n, dtype=np.float32) / SR
         noise = rng.normal(0.0, 1.0, n).astype(np.float32)
-        pink = one_pole_lowpass(noise, 1400) - one_pole_lowpass(noise, 220)
-        env = np.sin(np.pi * (t / dur)) ** 1.4
-        return (pink * env * 1.15).astype(np.float32)
+        air = one_pole_lowpass(noise, 1800) - one_pole_lowpass(noise, 240)
+        body = one_pole_lowpass(noise, 520) - one_pole_lowpass(noise, 120)
+        env = np.sin(np.pi * (t / dur)) ** 1.55
+        fade = np.minimum(1.0, np.minimum(t / 0.012, (dur - t) / 0.025))
+        return ((air * 0.85 + body * 0.55) * env * fade).astype(np.float32)
 
     if kind == "pop":
-        dur = 0.09
+        dur = 0.11
         n = int(dur * SR)
         t = np.arange(n, dtype=np.float32) / SR
-        freq = 210 + 440 * np.exp(-t * 42.0)
+        freq = 190 + 420 * np.exp(-t * 38.0)
         phase = 2.0 * np.pi * np.cumsum(freq) / SR
-        env = np.exp(-t * 46.0) * np.minimum(1.0, t / 0.004)
-        return (np.sin(phase) * env * 0.65).astype(np.float32)
+        env = np.exp(-t * 36.0) * np.minimum(1.0, t / 0.004)
+        fade_out = np.minimum(1.0, (dur - t) / 0.018)
+        sig = np.sin(phase) + 0.18 * np.sin(2.0 * phase) * np.exp(-t * 55.0)
+        return (sig * env * fade_out * 0.62).astype(np.float32)
+
+    if kind == "soft_click":
+        dur = 0.042
+        n = int(dur * SR)
+        t = np.arange(n, dtype=np.float32) / SR
+        tone = 0.72 * np.sin(2 * np.pi * 1050 * t) + 0.28 * np.sin(2 * np.pi * 2180 * t)
+        transient = one_pole_lowpass(rng.normal(0.0, 0.35, n).astype(np.float32), 2600) * np.exp(-t * 220.0)
+        env = np.exp(-t * 110.0) * np.minimum(1.0, t / 0.0025)
+        fade_out = np.minimum(1.0, (dur - t) / 0.008)
+        return ((tone * 0.65 + transient * 0.45) * env * fade_out * 0.55).astype(np.float32)
+
+    if kind == "subtle_bass":
+        dur = 0.52
+        n = int(dur * SR)
+        t = np.arange(n, dtype=np.float32) / SR
+        freq = 54.0 + 42.0 * np.exp(-t * 11.0)
+        phase = 2.0 * np.pi * np.cumsum(freq) / SR
+        sub = 0.82 * np.sin(phase) + 0.22 * np.sin(2.0 * phase) * np.exp(-t * 6.5)
+        attack = np.minimum(1.0, t / 0.028) ** 1.3
+        release = np.exp(-t * 5.2) * np.minimum(1.0, (dur - t) / 0.06)
+        warm = np.tanh(sub * 1.15)
+        return (warm * attack * release * 0.68).astype(np.float32)
 
     if kind == "click":
         dur = 0.045
@@ -368,6 +406,7 @@ def generate_ambient_bed(dur_sec: float) -> np.ndarray:
 
 
 def load_sfx_clip(kind: str, seed: int, use_yt: bool, cache_dir: Path, timeout_sec: int) -> tuple[np.ndarray, str]:
+    kind = _normalize_sfx_kind(kind)
     if use_yt:
         q_info = YT_SFX_QUERIES.get(kind, (f"short {kind} sound effect no copyright", 0.50))
         wav = fetch_yt_audio(q_info[0], f"sfx_{kind}", cache_dir, max_duration_sec=90, is_sfx=True, target_sfx_dur=q_info[1], timeout_sec=timeout_sec)
@@ -424,13 +463,15 @@ def active_rms(samples: np.ndarray, floor: float = 0.015) -> float:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build balanced yt-dlp/DSP SFX (0.5x voice) + BGM (0.5x SFX) master mix (-14 LUFS).")
+    parser = argparse.ArgumentParser(description="Build balanced yt-dlp/DSP SFX (0.5x voice) + BGM (0.5x SFX) master mix (-14 LUFS) or pure SFX with --no-voice.")
     parser.add_argument("project_dir", help="Project directory")
+    parser.add_argument("--no-voice", action="store_true", help="SFX-only mode (no voice.wav required); synthesizes clean numpy SFX into master_audio.wav")
+    parser.add_argument("--duration", type=float, default=None, help="Optional duration override in seconds for --no-voice mode")
     parser.add_argument("--no-bed", action="store_true", help="Disable background music bed")
     parser.add_argument("--no-yt", action="store_true", help="Offline mode: skip yt-dlp and use fast DSP audio")
     parser.add_argument("--bgm-file", help="Optional custom local background music MP3/WAV path")
-    parser.add_argument("--sfx-level", type=float, default=DEFAULT_SFX_LEVEL, help=f"SFX RMS relative to voiceover (default {DEFAULT_SFX_LEVEL} = half of voice)")
-    parser.add_argument("--bgm-level", type=float, default=None, help=f"BGM RMS relative to voiceover (default half of --sfx-level = {DEFAULT_BGM_LEVEL})")
+    parser.add_argument("--sfx-level", type=float, default=DEFAULT_SFX_LEVEL, help=f"SFX RMS relative to voiceover/ref (default {DEFAULT_SFX_LEVEL})")
+    parser.add_argument("--bgm-level", type=float, default=None, help=f"BGM RMS relative to voiceover/ref (default half of --sfx-level = {DEFAULT_BGM_LEVEL}, or 0 in --no-voice mode)")
     parser.add_argument("--yt-timeout", type=int, default=18, help="Max seconds per yt-dlp lookup (default 18)")
     parser.add_argument("--cache-dir", help="Optional audio cache directory override")
     args = parser.parse_args()
@@ -440,29 +481,43 @@ def main() -> None:
     words_path = project_dir / "words.json"
     words = json.loads(words_path.read_text(encoding="utf-8")) if words_path.is_file() else []
     voice_path = project_dir / "voice.wav"
-    if not voice_path.is_file():
-        raise SystemExit(f"Missing voice.wav in {project_dir}. Run voice_sync.py first.")
 
-    voice, sr = read_wav_mono(voice_path)
-    if sr != SR:
-        raise SystemExit(f"Expected {SR} Hz voice.wav, got {sr} Hz.")
+    if args.no_voice:
+        dur_sec = float(args.duration if args.duration is not None else timeline.get("duration_sec", 6.0))
+        if dur_sec <= 0:
+            raise SystemExit("Duration must be > 0 in --no-voice mode.")
+        voice = np.zeros(max(1, int(round(dur_sec * SR))), dtype=np.float32)
+        sr = SR
+        voice_stem = voice
+        voice_rms = 0.22  # Nominal reference level so ev_gain scales predictably without boosting silence
+    else:
+        if not voice_path.is_file():
+            raise SystemExit(f"Missing voice.wav in {project_dir}. Run voice_sync.py first (or pass --no-voice for SFX-only master_audio.wav).")
+        voice, sr = read_wav_mono(voice_path)
+        if sr != SR:
+            raise SystemExit(f"Expected {SR} Hz voice.wav, got {sr} Hz.")
+        voice_stem = voice * 0.94
+        voice_rms = max(0.02, active_rms(voice_stem))
 
     out_dir = project_dir / "out"
     out_dir.mkdir(exist_ok=True)
     cache_dir = Path(args.cache_dir).resolve() if args.cache_dir else default_audio_cache_dir()
     use_yt = (not args.no_yt) and (_ytdlp_cmd_base() is not None)
 
-    voice_stem = voice * 0.94
-    voice_rms = max(0.02, active_rms(voice_stem))
     target_sfx_rms = voice_rms * args.sfx_level
-    bgm_ratio = args.bgm_level if args.bgm_level is not None else round(args.sfx_level * 0.5, 4)
+    if args.bgm_level is not None:
+        bgm_ratio = args.bgm_level
+    elif args.no_voice and not args.bgm_file:
+        bgm_ratio = 0.0
+    else:
+        bgm_ratio = round(args.sfx_level * 0.5, 4)
 
     sfx_stem = np.zeros_like(voice)
     sfx_report: list[dict[str, Any]] = []
     sfx_cache: dict[str, tuple[np.ndarray, str]] = {}
 
     for i, ev in enumerate(timeline.get("sfx_events", [])):
-        kind = str(ev.get("kind", "pop"))
+        kind = _normalize_sfx_kind(str(ev.get("kind", "pop")))
         t_sec = float(ev.get("time", 0.0))
         ev_gain = float(ev.get("gain", 0.45))
 
@@ -470,12 +525,12 @@ def main() -> None:
             sfx_cache[kind] = load_sfx_clip(kind, 100 + i, use_yt, cache_dir, args.yt_timeout)
         clip, src = sfx_cache[kind]
 
-        masked = overlaps_word(t_sec, words)
+        masked = False if args.no_voice else overlaps_word(t_sec, words)
         duck_factor = 0.72 if masked else 1.0
         clip_rms = max(1e-4, active_rms(clip, floor=0.005))
         desired_rms = target_sfx_rms * (ev_gain / 0.45) * duck_factor
         scale = desired_rms / clip_rms
-        scaled = np.clip(clip * scale, -0.58, 0.58)
+        scaled = np.clip(clip * scale, -0.78, 0.78) if args.no_voice else np.clip(clip * scale, -0.58, 0.58)
 
         idx = int(t_sec * SR)
         if idx < 0 or idx >= len(sfx_stem):
@@ -520,11 +575,13 @@ def main() -> None:
     master_wav = project_dir / "master_audio.wav"
     write_wav_mono(raw_mix, pre_master, SR)
 
+    # Avoid loudnorm pumping on sparse SFX-only silence beds; cap peak cleanly at -1 dBTP instead.
+    af_chain = "alimiter=limit=0.89:attack=5:release=60" if (args.no_voice and bgm_ratio <= 0) else "loudnorm=I=-14:TP=-1.0:LRA=7"
     subprocess.run(
         [
             "ffmpeg", "-y", "-loglevel", "error",
             "-i", str(raw_mix),
-            "-af", "loudnorm=I=-14:TP=-1.0:LRA=7",
+            "-af", af_chain,
             "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le",
             str(master_wav),
         ],
@@ -532,17 +589,22 @@ def main() -> None:
     )
 
     summary = {
+        "mode": "sfx-only" if args.no_voice else "voice+sfx",
         "sfx_level": args.sfx_level,
         "bgm_level": bgm_ratio,
-        "voice_rms": round(voice_rms, 4),
+        "voice_rms": round(0.0 if args.no_voice else voice_rms, 4),
         "target_sfx_rms": round(target_sfx_rms, 4),
         "actual_bgm_rms": round(actual_bgm_rms, 4),
         "bgm_source": bgm_source,
         "yt_dlp_enabled": use_yt,
+        "master_filter": af_chain,
         "events": sfx_report,
     }
     (out_dir / "sfx_report.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(f"[sfx_studio] Mix ready: voice={voice_rms:.3f}, SFX={target_sfx_rms:.3f} (0.5x voice), BGM={actual_bgm_rms:.3f} (0.5x SFX, {bgm_source}) -> {master_wav.name} (-14 LUFS).")
+    if args.no_voice:
+        print(f"[sfx_studio] SFX-only mix ready: {len(sfx_report)} event(s), {dur_sec:.2f}s, filter={af_chain} -> {master_wav.name}.")
+    else:
+        print(f"[sfx_studio] Mix ready: voice={voice_rms:.3f}, SFX={target_sfx_rms:.3f} (0.5x voice), BGM={actual_bgm_rms:.3f} (0.5x SFX, {bgm_source}) -> {master_wav.name} (-14 LUFS).")
 
 
 if __name__ == "__main__":

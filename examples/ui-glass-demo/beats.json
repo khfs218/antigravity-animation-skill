@@ -1,0 +1,116 @@
+{
+  "title": "واجهة زجاجية مستقبلية",
+  "slug": "ui_glass_demo",
+  "output_name": "ui_glass_demo",
+  "output_format": "mp4",
+  "language": "ar",
+  "direction": "rtl",
+  "aspect_ratio": "9:16",
+  "fps": 60,
+  "fallback_duration_sec": 10.0,
+  "captions": false,
+  "palette": {
+    "bgDark": "#03050a",
+    "bgLight": "#f8fafc",
+    "ink": "#e2e8f0",
+    "accent1": "#38bdf8",
+    "accent2": "#8b5cf6",
+    "danger": "#f43f5e",
+    "mint": "#10b981"
+  },
+  "beats": [
+    {
+      "id": "B1",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "تأسيس هوية بصرية داكنة فاخرة مع جملة افتتاحية واضحة وحركة خلفية متواصلة.",
+      "visual_metaphor": "خلفية سوداء عميقة بشبكة نقاط وهالة ضوئية زرقاء وبنفسجية تتنفس مع دخول عبارة كل شيء يبدأ بفكرة واحدة بتلاشي ضبابي وتسارع حاد.",
+      "narration": "كل شيء يبدأ بفكرة واحدة",
+      "camera": { "move": "push_in", "zoom_start": 1.0, "zoom_end": 1.04 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.15, "desc": "Ambient glow expands and eyebrow pill enters" },
+        { "at_sec": 0.25, "desc": "Headline snaps in with blur fade" },
+        { "at_sec": 1.45, "desc": "Luminous hairline sheen sweeps beneath headline" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.04, "kind": "subtle_bass", "gain": 0.56 },
+        { "offset_sec": 0.20, "kind": "whoosh", "gain": 0.44 }
+      ]
+    },
+    {
+      "id": "B2",
+      "style": "spatial-3d",
+      "shot_size": "close_up",
+      "comprehension_goal": "إظهار تفاعل كتابة الأمر داخل مربع بحث زجاجي ثلاثي الأبعاد والضغط على زر الإرسال.",
+      "visual_metaphor": "هبوط ومضة ضوئية تفتح مربع بحث زجاجي شفاف مع كتابة متتابعة وإمالة كاميرا ثلاثية الأبعاد تتابع النص ثم نبضة ضغط على زر الإرسال.",
+      "narration": "صمّم واجهة مستقبلية متكاملة",
+      "camera": { "move": "pan_left", "zoom_start": 1.0, "zoom_end": 1.06 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.05, "desc": "Light flash beam drops and triggers search bar expansion" },
+        { "at_sec": 0.58, "desc": "RTL typing effect begins across the frosted glass field" },
+        { "at_sec": 2.68, "desc": "Send button press pulse and ripple shockwave" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.54 },
+        { "offset_sec": 0.22, "kind": "subtle_bass", "gain": 0.42 },
+        { "offset_sec": 0.62, "kind": "soft_click", "gain": 0.30 },
+        { "offset_sec": 0.80, "kind": "soft_click", "gain": 0.26 },
+        { "offset_sec": 0.98, "kind": "soft_click", "gain": 0.28 },
+        { "offset_sec": 1.18, "kind": "soft_click", "gain": 0.25 },
+        { "offset_sec": 1.38, "kind": "soft_click", "gain": 0.29 },
+        { "offset_sec": 1.58, "kind": "soft_click", "gain": 0.26 },
+        { "offset_sec": 1.78, "kind": "soft_click", "gain": 0.28 },
+        { "offset_sec": 1.98, "kind": "soft_click", "gain": 0.25 },
+        { "offset_sec": 2.18, "kind": "soft_click", "gain": 0.27 },
+        { "offset_sec": 2.38, "kind": "soft_click", "gain": 0.30 },
+        { "offset_sec": 2.68, "kind": "pop", "gain": 0.58 },
+        { "offset_sec": 2.74, "kind": "subtle_bass", "gain": 0.52 }
+      ]
+    },
+    {
+      "id": "B3",
+      "style": "collage-25d",
+      "shot_size": "medium",
+      "comprehension_goal": "إبراز تنوع مكونات الواجهة المستقبلية عبر 4 بطاقات زجاجية ملونة تنطلق بسلاسة.",
+      "visual_metaphor": "انفجار ضوئي سلس يطلق 4 بطاقات زجاجية ملونة في مسارات مقوسة بارتداد نابضي مع تتبع كاميرا ديناميكي وتبدل ألوان التوهج الخلفي.",
+      "narration": "ألوان وهندسة وأداء وتفاعل",
+      "camera": { "move": "pull_out", "zoom_start": 1.08, "zoom_end": 1.0 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.04, "desc": "Radial burst emits 4 glass UI cards along curved arcs" },
+        { "at_sec": 0.90, "desc": "Cards settle with spring overshoot and animated inner widgets" },
+        { "at_sec": 1.85, "desc": "Background glow shifts to cyan/emerald/magenta harmony" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.02, "kind": "whoosh", "gain": 0.62 },
+        { "offset_sec": 0.14, "kind": "pop", "gain": 0.44 },
+        { "offset_sec": 0.30, "kind": "pop", "gain": 0.46 },
+        { "offset_sec": 0.46, "kind": "pop", "gain": 0.45 },
+        { "offset_sec": 0.62, "kind": "pop", "gain": 0.48 },
+        { "offset_sec": 0.95, "kind": "soft_click", "gain": 0.28 },
+        { "offset_sec": 1.75, "kind": "whoosh", "gain": 0.34 }
+      ]
+    },
+    {
+      "id": "B4",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "إنهاء العرض بهالة فاخرة وتجميع متماسك للبطاقات مع رسالة ختامية متوهجة.",
+      "visual_metaphor": "تندمج البطاقات الأربع في إطار زجاجي ختامي متوهج يكشف عبارة صُنع بدقة عالية مع ومضة ضوئية مستمرة.",
+      "narration": "صُنع بدقة عالية",
+      "camera": { "move": "push_in", "zoom_start": 1.04, "zoom_end": 1.0 },
+      "transition": { "kind": "cut" },
+      "sub_events": [
+        { "at_sec": 0.05, "desc": "Cards converge smoothly into the hero showcase frame" },
+        { "at_sec": 0.38, "desc": "Glowing headline reveals with shimmer sweep" }
+      ],
+      "sfx_cues": [
+        { "offset_sec": 0.00, "kind": "whoosh", "gain": 0.56 },
+        { "offset_sec": 0.36, "kind": "subtle_bass", "gain": 0.62 },
+        { "offset_sec": 0.52, "kind": "soft_click", "gain": 0.34 }
+      ]
+    }
+  ]
+}

@@ -102,7 +102,7 @@ def build_timeline(beats_cfg: dict[str, Any], words: list[dict[str, Any]], audio
                 "source": f"{b['id']}:cue",
             })
 
-    return {
+    timeline_out = {
         "title": beats_cfg.get("title", "Untitled Explainer"),
         "slug": beats_cfg.get("slug", "explainer"),
         "output_name": beats_cfg.get("output_name", beats_cfg.get("slug", "explainer")),
@@ -123,6 +123,10 @@ def build_timeline(beats_cfg: dict[str, Any], words: list[dict[str, Any]], audio
         "beats": built_beats,
         "sfx_events": sfx_events,
     }
+    for opt_key in ("language", "direction", "rtl", "font_family"):
+        if opt_key in beats_cfg:
+            timeline_out[opt_key] = beats_cfg[opt_key]
+    return timeline_out
 
 
 def default_transition_sfx(trans_kind: str) -> str:
@@ -133,11 +137,14 @@ def default_transition_sfx(trans_kind: str) -> str:
         "flash_cut": "thud",
         "iris_wipe": "pop",
         "shutter_split": "click",
+        "soft_click": "soft_click",
+        "subtle_bass": "subtle_bass",
     }.get(trans_kind, "whoosh")
 
 
 def find_word_in_beat(words: list[dict[str, Any]], query: str) -> dict[str, Any] | None:
-    norm = lambda s: "".join(c for c in s.lower() if c.isalnum())
+    strip_marks = lambda s: "".join(c for c in s.lower() if not ("\u064b" <= c <= "\u065f" or c == "\u0670"))
+    norm = lambda s: "".join(c for c in strip_marks(s) if c.isalnum())
     q = norm(query)
     for w in words:
         if norm(w.get("word", "")) == q:

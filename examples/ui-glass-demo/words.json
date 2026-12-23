@@ -1,0 +1,16 @@
+[
+  { "word": "كل", "start": 0.05, "end": 0.45, "beat_id": "B1" },
+  { "word": "فكرة", "start": 0.45, "end": 1.15, "beat_id": "B1" },
+  { "word": "واحدة", "start": 1.15, "end": 2.05, "beat_id": "B1" },
+  { "word": "صمّم", "start": 2.2333, "end": 2.95, "beat_id": "B2" },
+  { "word": "واجهة", "start": 2.95, "end": 3.70, "beat_id": "B2" },
+  { "word": "مستقبلية", "start": 3.70, "end": 4.55, "beat_id": "B2" },
+  { "word": "متكاملة", "start": 4.55, "end": 5.35, "beat_id": "B2" },
+  { "word": "ألوان", "start": 5.5333, "end": 6.20, "beat_id": "B3" },
+  { "word": "هندسة", "start": 6.20, "end": 6.95, "beat_id": "B3" },
+  { "word": "أداء", "start": 6.95, "end": 7.65, "beat_id": "B3" },
+  { "word": "تفاعل", "start": 7.65, "end": 8.35, "beat_id": "B3" },
+  { "word": "صُنع", "start": 8.5333, "end": 9.00, "beat_id": "B4" },
+  { "word": "بدقة", "start": 9.00, "end": 9.45, "beat_id": "B4" },
+  { "word": "عالية", "start": 9.45, "end": 9.95, "beat_id": "B4" }
+]

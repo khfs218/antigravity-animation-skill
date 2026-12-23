@@ -1,0 +1,459 @@
+{
+  "title": "\u0648\u0627\u062c\u0647\u0629 \u0632\u062c\u0627\u062c\u064a\u0629 \u0645\u0633\u062a\u0642\u0628\u0644\u064a\u0629",
+  "slug": "ui_glass_demo",
+  "output_name": "ui_glass_demo",
+  "output_format": "mp4",
+  "template_id": "custom",
+  "palette_id": "custom",
+  "stage_world": "custom",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "duration_sec": 10.0,
+  "total_frames": 600,
+  "captions": false,
+  "caption_max_words": 3,
+  "palette": {
+    "bgDark": "#03050a",
+    "bgLight": "#f8fafc",
+    "ink": "#e2e8f0",
+    "accent1": "#38bdf8",
+    "accent2": "#8b5cf6",
+    "danger": "#f43f5e",
+    "mint": "#10b981"
+  },
+  "assets": {},
+  "beats": [
+    {
+      "id": "B1",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "\u062a\u0623\u0633\u064a\u0633 \u0647\u0648\u064a\u0629 \u0628\u0635\u0631\u064a\u0629 \u062f\u0627\u0643\u0646\u0629 \u0641\u0627\u062e\u0631\u0629 \u0645\u0639 \u062c\u0645\u0644\u0629 \u0627\u0641\u062a\u062a\u0627\u062d\u064a\u0629 \u0648\u0627\u0636\u062d\u0629 \u0648\u062d\u0631\u0643\u0629 \u062e\u0644\u0641\u064a\u0629 \u0645\u062a\u0648\u0627\u0635\u0644\u0629.",
+      "visual_metaphor": "\u062e\u0644\u0641\u064a\u0629 \u0633\u0648\u062f\u0627\u0621 \u0639\u0645\u064a\u0642\u0629 \u0628\u0634\u0628\u0643\u0629 \u0646\u0642\u0627\u0637 \u0648\u0647\u0627\u0644\u0629 \u0636\u0648\u0626\u064a\u0629 \u0632\u0631\u0642\u0627\u0621 \u0648\u0628\u0646\u0641\u0633\u062c\u064a\u0629 \u062a\u062a\u0646\u0641\u0633 \u0645\u0639 \u062f\u062e\u0648\u0644 \u0639\u0628\u0627\u0631\u0629 \u0643\u0644 \u0634\u064a\u0621 \u064a\u0628\u062f\u0623 \u0628\u0641\u0643\u0631\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u062a\u0644\u0627\u0634\u064a \u0636\u0628\u0627\u0628\u064a \u0648\u062a\u0633\u0627\u0631\u0639 \u062d\u0627\u062f.",
+      "narration": "\u0643\u0644 \u0634\u064a\u0621 \u064a\u0628\u062f\u0623 \u0628\u0641\u0643\u0631\u0629 \u0648\u0627\u062d\u062f\u0629",
+      "camera": {
+        "move": "push_in",
+        "zoom_start": 1.0,
+        "zoom_end": 1.04
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.15,
+          "desc": "Ambient glow expands and eyebrow pill enters"
+        },
+        {
+          "at_sec": 0.25,
+          "desc": "Headline snaps in with blur fade"
+        },
+        {
+          "at_sec": 1.45,
+          "desc": "Luminous hairline sheen sweeps beneath headline"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.04,
+          "kind": "subtle_bass",
+          "gain": 0.56
+        },
+        {
+          "offset_sec": 0.2,
+          "kind": "whoosh",
+          "gain": 0.44
+        }
+      ],
+      "start_frame": 0,
+      "start_sec": 0.0,
+      "end_frame": 132,
+      "end_sec": 2.2
+    },
+    {
+      "id": "B2",
+      "style": "spatial-3d",
+      "shot_size": "close_up",
+      "comprehension_goal": "\u0625\u0638\u0647\u0627\u0631 \u062a\u0641\u0627\u0639\u0644 \u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0623\u0645\u0631 \u062f\u0627\u062e\u0644 \u0645\u0631\u0628\u0639 \u0628\u062d\u062b \u0632\u062c\u0627\u062c\u064a \u062b\u0644\u0627\u062b\u064a \u0627\u0644\u0623\u0628\u0639\u0627\u062f \u0648\u0627\u0644\u0636\u063a\u0637 \u0639\u0644\u0649 \u0632\u0631 \u0627\u0644\u0625\u0631\u0633\u0627\u0644.",
+      "visual_metaphor": "\u0647\u0628\u0648\u0637 \u0648\u0645\u0636\u0629 \u0636\u0648\u0626\u064a\u0629 \u062a\u0641\u062a\u062d \u0645\u0631\u0628\u0639 \u0628\u062d\u062b \u0632\u062c\u0627\u062c\u064a \u0634\u0641\u0627\u0641 \u0645\u0639 \u0643\u062a\u0627\u0628\u0629 \u0645\u062a\u062a\u0627\u0628\u0639\u0629 \u0648\u0625\u0645\u0627\u0644\u0629 \u0643\u0627\u0645\u064a\u0631\u0627 \u062b\u0644\u0627\u062b\u064a\u0629 \u0627\u0644\u0623\u0628\u0639\u0627\u062f \u062a\u062a\u0627\u0628\u0639 \u0627\u0644\u0646\u0635 \u062b\u0645 \u0646\u0628\u0636\u0629 \u0636\u063a\u0637 \u0639\u0644\u0649 \u0632\u0631 \u0627\u0644\u0625\u0631\u0633\u0627\u0644.",
+      "narration": "\u0635\u0645\u0651\u0645 \u0648\u0627\u062c\u0647\u0629 \u0645\u0633\u062a\u0642\u0628\u0644\u064a\u0629 \u0645\u062a\u0643\u0627\u0645\u0644\u0629",
+      "camera": {
+        "move": "pan_left",
+        "zoom_start": 1.0,
+        "zoom_end": 1.06
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.05,
+          "desc": "Light flash beam drops and triggers search bar expansion"
+        },
+        {
+          "at_sec": 0.58,
+          "desc": "RTL typing effect begins across the frosted glass field"
+        },
+        {
+          "at_sec": 2.68,
+          "desc": "Send button press pulse and ripple shockwave"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.54
+        },
+        {
+          "offset_sec": 0.22,
+          "kind": "subtle_bass",
+          "gain": 0.42
+        },
+        {
+          "offset_sec": 0.62,
+          "kind": "soft_click",
+          "gain": 0.3
+        },
+        {
+          "offset_sec": 0.8,
+          "kind": "soft_click",
+          "gain": 0.26
+        },
+        {
+          "offset_sec": 0.98,
+          "kind": "soft_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 1.18,
+          "kind": "soft_click",
+          "gain": 0.25
+        },
+        {
+          "offset_sec": 1.38,
+          "kind": "soft_click",
+          "gain": 0.29
+        },
+        {
+          "offset_sec": 1.58,
+          "kind": "soft_click",
+          "gain": 0.26
+        },
+        {
+          "offset_sec": 1.78,
+          "kind": "soft_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 1.98,
+          "kind": "soft_click",
+          "gain": 0.25
+        },
+        {
+          "offset_sec": 2.18,
+          "kind": "soft_click",
+          "gain": 0.27
+        },
+        {
+          "offset_sec": 2.38,
+          "kind": "soft_click",
+          "gain": 0.3
+        },
+        {
+          "offset_sec": 2.68,
+          "kind": "pop",
+          "gain": 0.58
+        },
+        {
+          "offset_sec": 2.74,
+          "kind": "subtle_bass",
+          "gain": 0.52
+        }
+      ],
+      "start_frame": 132,
+      "start_sec": 2.2,
+      "end_frame": 330,
+      "end_sec": 5.5
+    },
+    {
+      "id": "B3",
+      "style": "collage-25d",
+      "shot_size": "medium",
+      "comprehension_goal": "\u0625\u0628\u0631\u0627\u0632 \u062a\u0646\u0648\u0639 \u0645\u0643\u0648\u0646\u0627\u062a \u0627\u0644\u0648\u0627\u062c\u0647\u0629 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644\u064a\u0629 \u0639\u0628\u0631 4 \u0628\u0637\u0627\u0642\u0627\u062a \u0632\u062c\u0627\u062c\u064a\u0629 \u0645\u0644\u0648\u0646\u0629 \u062a\u0646\u0637\u0644\u0642 \u0628\u0633\u0644\u0627\u0633\u0629.",
+      "visual_metaphor": "\u0627\u0646\u0641\u062c\u0627\u0631 \u0636\u0648\u0626\u064a \u0633\u0644\u0633 \u064a\u0637\u0644\u0642 4 \u0628\u0637\u0627\u0642\u0627\u062a \u0632\u062c\u0627\u062c\u064a\u0629 \u0645\u0644\u0648\u0646\u0629 \u0641\u064a \u0645\u0633\u0627\u0631\u0627\u062a \u0645\u0642\u0648\u0633\u0629 \u0628\u0627\u0631\u062a\u062f\u0627\u062f \u0646\u0627\u0628\u0636\u064a \u0645\u0639 \u062a\u062a\u0628\u0639 \u0643\u0627\u0645\u064a\u0631\u0627 \u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a \u0648\u062a\u0628\u062f\u0644 \u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u062a\u0648\u0647\u062c \u0627\u0644\u062e\u0644\u0641\u064a.",
+      "narration": "\u0623\u0644\u0648\u0627\u0646 \u0648\u0647\u0646\u062f\u0633\u0629 \u0648\u0623\u062f\u0627\u0621 \u0648\u062a\u0641\u0627\u0639\u0644",
+      "camera": {
+        "move": "pull_out",
+        "zoom_start": 1.08,
+        "zoom_end": 1.0
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.04,
+          "desc": "Radial burst emits 4 glass UI cards along curved arcs"
+        },
+        {
+          "at_sec": 0.9,
+          "desc": "Cards settle with spring overshoot and animated inner widgets"
+        },
+        {
+          "at_sec": 1.85,
+          "desc": "Background glow shifts to cyan/emerald/magenta harmony"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.02,
+          "kind": "whoosh",
+          "gain": 0.62
+        },
+        {
+          "offset_sec": 0.14,
+          "kind": "pop",
+          "gain": 0.44
+        },
+        {
+          "offset_sec": 0.3,
+          "kind": "pop",
+          "gain": 0.46
+        },
+        {
+          "offset_sec": 0.46,
+          "kind": "pop",
+          "gain": 0.45
+        },
+        {
+          "offset_sec": 0.62,
+          "kind": "pop",
+          "gain": 0.48
+        },
+        {
+          "offset_sec": 0.95,
+          "kind": "soft_click",
+          "gain": 0.28
+        },
+        {
+          "offset_sec": 1.75,
+          "kind": "whoosh",
+          "gain": 0.34
+        }
+      ],
+      "start_frame": 330,
+      "start_sec": 5.5,
+      "end_frame": 510,
+      "end_sec": 8.5
+    },
+    {
+      "id": "B4",
+      "style": "editorial-motion",
+      "shot_size": "wide",
+      "comprehension_goal": "\u0625\u0646\u0647\u0627\u0621 \u0627\u0644\u0639\u0631\u0636 \u0628\u0647\u0627\u0644\u0629 \u0641\u0627\u062e\u0631\u0629 \u0648\u062a\u062c\u0645\u064a\u0639 \u0645\u062a\u0645\u0627\u0633\u0643 \u0644\u0644\u0628\u0637\u0627\u0642\u0627\u062a \u0645\u0639 \u0631\u0633\u0627\u0644\u0629 \u062e\u062a\u0627\u0645\u064a\u0629 \u0645\u062a\u0648\u0647\u062c\u0629.",
+      "visual_metaphor": "\u062a\u0646\u062f\u0645\u062c \u0627\u0644\u0628\u0637\u0627\u0642\u0627\u062a \u0627\u0644\u0623\u0631\u0628\u0639 \u0641\u064a \u0625\u0637\u0627\u0631 \u0632\u062c\u0627\u062c\u064a \u062e\u062a\u0627\u0645\u064a \u0645\u062a\u0648\u0647\u062c \u064a\u0643\u0634\u0641 \u0639\u0628\u0627\u0631\u0629 \u0635\u064f\u0646\u0639 \u0628\u062f\u0642\u0629 \u0639\u0627\u0644\u064a\u0629 \u0645\u0639 \u0648\u0645\u0636\u0629 \u0636\u0648\u0626\u064a\u0629 \u0645\u0633\u062a\u0645\u0631\u0629.",
+      "narration": "\u0635\u064f\u0646\u0639 \u0628\u062f\u0642\u0629 \u0639\u0627\u0644\u064a\u0629",
+      "camera": {
+        "move": "push_in",
+        "zoom_start": 1.04,
+        "zoom_end": 1.0
+      },
+      "transition": {
+        "kind": "cut"
+      },
+      "sub_events": [
+        {
+          "at_sec": 0.05,
+          "desc": "Cards converge smoothly into the hero showcase frame"
+        },
+        {
+          "at_sec": 0.38,
+          "desc": "Glowing headline reveals with shimmer sweep"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "offset_sec": 0.0,
+          "kind": "whoosh",
+          "gain": 0.56
+        },
+        {
+          "offset_sec": 0.36,
+          "kind": "subtle_bass",
+          "gain": 0.62
+        },
+        {
+          "offset_sec": 0.52,
+          "kind": "soft_click",
+          "gain": 0.34
+        }
+      ],
+      "start_frame": 510,
+      "start_sec": 8.5,
+      "end_frame": 600,
+      "end_sec": 10.0
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 0.04,
+      "kind": "subtle_bass",
+      "gain": 0.56,
+      "source": "B1:cue"
+    },
+    {
+      "time": 0.2,
+      "kind": "whoosh",
+      "gain": 0.44,
+      "source": "B1:cue"
+    },
+    {
+      "time": 2.2,
+      "kind": "whoosh",
+      "gain": 0.54,
+      "source": "B2:cue"
+    },
+    {
+      "time": 2.4200000000000004,
+      "kind": "subtle_bass",
+      "gain": 0.42,
+      "source": "B2:cue"
+    },
+    {
+      "time": 2.8200000000000003,
+      "kind": "soft_click",
+      "gain": 0.3,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.0,
+      "kind": "soft_click",
+      "gain": 0.26,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.18,
+      "kind": "soft_click",
+      "gain": 0.28,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.38,
+      "kind": "soft_click",
+      "gain": 0.25,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.58,
+      "kind": "soft_click",
+      "gain": 0.29,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.7800000000000002,
+      "kind": "soft_click",
+      "gain": 0.26,
+      "source": "B2:cue"
+    },
+    {
+      "time": 3.9800000000000004,
+      "kind": "soft_click",
+      "gain": 0.28,
+      "source": "B2:cue"
+    },
+    {
+      "time": 4.18,
+      "kind": "soft_click",
+      "gain": 0.25,
+      "source": "B2:cue"
+    },
+    {
+      "time": 4.380000000000001,
+      "kind": "soft_click",
+      "gain": 0.27,
+      "source": "B2:cue"
+    },
+    {
+      "time": 4.58,
+      "kind": "soft_click",
+      "gain": 0.3,
+      "source": "B2:cue"
+    },
+    {
+      "time": 4.880000000000001,
+      "kind": "pop",
+      "gain": 0.58,
+      "source": "B2:cue"
+    },
+    {
+      "time": 4.94,
+      "kind": "subtle_bass",
+      "gain": 0.52,
+      "source": "B2:cue"
+    },
+    {
+      "time": 5.52,
+      "kind": "whoosh",
+      "gain": 0.62,
+      "source": "B3:cue"
+    },
+    {
+      "time": 5.64,
+      "kind": "pop",
+      "gain": 0.44,
+      "source": "B3:cue"
+    },
+    {
+      "time": 5.8,
+      "kind": "pop",
+      "gain": 0.46,
+      "source": "B3:cue"
+    },
+    {
+      "time": 5.96,
+      "kind": "pop",
+      "gain": 0.45,
+      "source": "B3:cue"
+    },
+    {
+      "time": 6.12,
+      "kind": "pop",
+      "gain": 0.48,
+      "source": "B3:cue"
+    },
+    {
+      "time": 6.45,
+      "kind": "soft_click",
+      "gain": 0.28,
+      "source": "B3:cue"
+    },
+    {
+      "time": 7.25,
+      "kind": "whoosh",
+      "gain": 0.34,
+      "source": "B3:cue"
+    },
+    {
+      "time": 8.5,
+      "kind": "whoosh",
+      "gain": 0.56,
+      "source": "B4:cue"
+    },
+    {
+      "time": 8.86,
+      "kind": "subtle_bass",
+      "gain": 0.62,
+      "source": "B4:cue"
+    },
+    {
+      "time": 9.02,
+      "kind": "soft_click",
+      "gain": 0.34,
+      "source": "B4:cue"
+    }
+  ],
+  "language": "ar",
+  "direction": "rtl"
+}
