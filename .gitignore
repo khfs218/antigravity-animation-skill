@@ -11,3 +11,9 @@ examples/*/master_audio.wav
 examples/*/timeline.json
 .DS_Store
 Thumbs.db
+google_ecosystem_video/node_modules/
+google_ecosystem_video/out/
+google_ecosystem_video/.voice_cache/
+google_ecosystem_video/qa_frames/
+google_ecosystem_video/public/assets/voice_full.wav
+google_ecosystem_video/public/assets/master_audio.wav

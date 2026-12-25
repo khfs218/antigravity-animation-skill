@@ -1,0 +1,2341 @@
+{
+  "fps": 30,
+  "chunkCount": 81,
+  "chunks": [
+    {
+      "startMs": 0.0,
+      "endMs": 1310.6,
+      "startFrame": 0,
+      "endFrame": 40,
+      "words": [
+        {
+          "word": "الكل",
+          "startMs": 0.0,
+          "endMs": 327.6
+        },
+        {
+          "word": "يحدثك",
+          "startMs": 327.6,
+          "endMs": 716.0
+        },
+        {
+          "word": "عن",
+          "startMs": 716.0,
+          "endMs": 922.2
+        },
+        {
+          "word": "صناعة",
+          "startMs": 922.2,
+          "endMs": 1310.6
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s01"
+    },
+    {
+      "startMs": 1310.6,
+      "endMs": 3482.7,
+      "startFrame": 39,
+      "endFrame": 105,
+      "words": [
+        {
+          "word": "المحتوى",
+          "startMs": 1310.6,
+          "endMs": 1820.2
+        },
+        {
+          "word": "بالذكاء",
+          "startMs": 1820.2,
+          "endMs": 2329.9
+        },
+        {
+          "word": "الاصطناعي،",
+          "startMs": 2329.9,
+          "endMs": 3094.4
+        },
+        {
+          "word": "لكنهم",
+          "startMs": 3094.4,
+          "endMs": 3482.7
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s01"
+    },
+    {
+      "startMs": 3482.7,
+      "endMs": 4781.1,
+      "startFrame": 104,
+      "endFrame": 144,
+      "words": [
+        {
+          "word": "يخفون",
+          "startMs": 3482.7,
+          "endMs": 3871.0
+        },
+        {
+          "word": "عنك",
+          "startMs": 3871.0,
+          "endMs": 4138.0
+        },
+        {
+          "word": "الحقيقة:",
+          "startMs": 4138.0,
+          "endMs": 4781.1
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s01"
+    },
+    {
+      "startMs": 4921.1,
+      "endMs": 7018.8,
+      "startFrame": 147,
+      "endFrame": 211,
+      "words": [
+        {
+          "word": "الاشتراكات",
+          "startMs": 4921.1,
+          "endMs": 5729.0
+        },
+        {
+          "word": "المدفوعة",
+          "startMs": 5729.0,
+          "endMs": 6395.2
+        },
+        {
+          "word": "تبدأ",
+          "startMs": 6395.2,
+          "endMs": 6777.9
+        },
+        {
+          "word": "من",
+          "startMs": 6777.9,
+          "endMs": 7018.8
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s02"
+    },
+    {
+      "startMs": 7018.8,
+      "endMs": 8379.5,
+      "startFrame": 210,
+      "endFrame": 252,
+      "words": [
+        {
+          "word": "ستين",
+          "startMs": 7018.8,
+          "endMs": 7401.5
+        },
+        {
+          "word": "دولاراً",
+          "startMs": 7401.5,
+          "endMs": 7926.0
+        },
+        {
+          "word": "شهرياً",
+          "startMs": 7926.0,
+          "endMs": 8379.5
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s02"
+    },
+    {
+      "startMs": 8379.5,
+      "endMs": 9981.2,
+      "startFrame": 251,
+      "endFrame": 300,
+      "words": [
+        {
+          "word": "وتحتاج",
+          "startMs": 8379.5,
+          "endMs": 8904.0
+        },
+        {
+          "word": "حاسوباً",
+          "startMs": 8904.0,
+          "endMs": 9428.4
+        },
+        {
+          "word": "قوياً!",
+          "startMs": 9428.4,
+          "endMs": 9981.2
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s02"
+    },
+    {
+      "startMs": 10121.2,
+      "endMs": 11256.5,
+      "startFrame": 303,
+      "endFrame": 338,
+      "words": [
+        {
+          "word": "في",
+          "startMs": 10121.2,
+          "endMs": 10331.0
+        },
+        {
+          "word": "دقيقتين",
+          "startMs": 10331.0,
+          "endMs": 10849.3
+        },
+        {
+          "word": "فقط،",
+          "startMs": 10849.3,
+          "endMs": 11256.5
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s03"
+    },
+    {
+      "startMs": 11256.5,
+      "endMs": 12897.8,
+      "startFrame": 337,
+      "endFrame": 387,
+      "words": [
+        {
+          "word": "سأكشف",
+          "startMs": 11256.5,
+          "endMs": 11651.4
+        },
+        {
+          "word": "لك",
+          "startMs": 11651.4,
+          "endMs": 11861.2
+        },
+        {
+          "word": "الطريقة",
+          "startMs": 11861.2,
+          "endMs": 12379.5
+        },
+        {
+          "word": "الكاملة",
+          "startMs": 12379.5,
+          "endMs": 12897.8
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s03"
+    },
+    {
+      "startMs": 12897.8,
+      "endMs": 14749.0,
+      "startFrame": 386,
+      "endFrame": 443,
+      "words": [
+        {
+          "word": "لصناعة",
+          "startMs": 12897.8,
+          "endMs": 13354.5
+        },
+        {
+          "word": "هذا",
+          "startMs": 13354.5,
+          "endMs": 13625.9
+        },
+        {
+          "word": "الفيديو",
+          "startMs": 13625.9,
+          "endMs": 14144.3
+        },
+        {
+          "word": "بالذات.",
+          "startMs": 14144.3,
+          "endMs": 14749.0
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s03"
+    },
+    {
+      "startMs": 14889.0,
+      "endMs": 16819.0,
+      "startFrame": 446,
+      "endFrame": 505,
+      "words": [
+        {
+          "word": "من",
+          "startMs": 14889.0,
+          "endMs": 15153.6
+        },
+        {
+          "word": "هاتفك،",
+          "startMs": 15153.6,
+          "endMs": 15822.8
+        },
+        {
+          "word": "بأدوات",
+          "startMs": 15822.8,
+          "endMs": 16398.7
+        },
+        {
+          "word": "جوجل",
+          "startMs": 16398.7,
+          "endMs": 16819.0
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s04"
+    },
+    {
+      "startMs": 16819.0,
+      "endMs": 18515.5,
+      "startFrame": 504,
+      "endFrame": 556,
+      "words": [
+        {
+          "word": "فقط،",
+          "startMs": 16819.0,
+          "endMs": 17332.6
+        },
+        {
+          "word": "وبصفر",
+          "startMs": 17332.6,
+          "endMs": 17830.7
+        },
+        {
+          "word": "دولار.",
+          "startMs": 17830.7,
+          "endMs": 18515.5
+        }
+      ],
+      "chapterId": "CH.00",
+      "sentenceId": "ch00_s04"
+    },
+    {
+      "startMs": 18835.5,
+      "endMs": 20595.9,
+      "startFrame": 565,
+      "endFrame": 618,
+      "words": [
+        {
+          "word": "الخطوة",
+          "startMs": 18835.5,
+          "endMs": 19304.1
+        },
+        {
+          "word": "الأولى",
+          "startMs": 19304.1,
+          "endMs": 19772.7
+        },
+        {
+          "word": "هي",
+          "startMs": 19772.7,
+          "endMs": 19988.0
+        },
+        {
+          "word": "الأساس:",
+          "startMs": 19988.0,
+          "endMs": 20595.9
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s01"
+    },
+    {
+      "startMs": 20595.9,
+      "endMs": 22943.9,
+      "startFrame": 617,
+      "endFrame": 689,
+      "words": [
+        {
+          "word": "هندسة",
+          "startMs": 20595.9,
+          "endMs": 21001.2
+        },
+        {
+          "word": "السكريبت",
+          "startMs": 21001.2,
+          "endMs": 21596.4
+        },
+        {
+          "word": "القوي",
+          "startMs": 21596.4,
+          "endMs": 22001.7
+        },
+        {
+          "word": "في",
+          "startMs": 22001.7,
+          "endMs": 22217.0
+        },
+        {
+          "word": "Gemini.",
+          "startMs": 22217.0,
+          "endMs": 22943.9
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s01"
+    },
+    {
+      "startMs": 23083.9,
+      "endMs": 24337.9,
+      "startFrame": 692,
+      "endFrame": 731,
+      "words": [
+        {
+          "word": "أكبر",
+          "startMs": 23083.9,
+          "endMs": 23448.0
+        },
+        {
+          "word": "خطأ",
+          "startMs": 23448.0,
+          "endMs": 23744.6
+        },
+        {
+          "word": "أن",
+          "startMs": 23744.6,
+          "endMs": 23973.8
+        },
+        {
+          "word": "تكتب",
+          "startMs": 23973.8,
+          "endMs": 24337.9
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s02"
+    },
+    {
+      "startMs": 24337.9,
+      "endMs": 25362.6,
+      "startFrame": 730,
+      "endFrame": 761,
+      "words": [
+        {
+          "word": "له",
+          "startMs": 24337.9,
+          "endMs": 24567.1
+        },
+        {
+          "word": "أعطني",
+          "startMs": 24567.1,
+          "endMs": 24998.6
+        },
+        {
+          "word": "فكرة",
+          "startMs": 24998.6,
+          "endMs": 25362.6
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s02"
+    },
+    {
+      "startMs": 25362.6,
+      "endMs": 26886.3,
+      "startFrame": 760,
+      "endFrame": 807,
+      "words": [
+        {
+          "word": "فيديو",
+          "startMs": 25362.6,
+          "endMs": 25794.1
+        },
+        {
+          "word": "وتنتظر",
+          "startMs": 25794.1,
+          "endMs": 26293.0
+        },
+        {
+          "word": "معجزة!",
+          "startMs": 26293.0,
+          "endMs": 26886.3
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s02"
+    },
+    {
+      "startMs": 27026.3,
+      "endMs": 28061.7,
+      "startFrame": 810,
+      "endFrame": 842,
+      "words": [
+        {
+          "word": "بدلاً",
+          "startMs": 27026.3,
+          "endMs": 27389.4
+        },
+        {
+          "word": "من",
+          "startMs": 27389.4,
+          "endMs": 27618.0
+        },
+        {
+          "word": "ذلك،",
+          "startMs": 27618.0,
+          "endMs": 28061.7
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s03"
+    },
+    {
+      "startMs": 28061.7,
+      "endMs": 29836.8,
+      "startFrame": 841,
+      "endFrame": 896,
+      "words": [
+        {
+          "word": "أعطه",
+          "startMs": 28061.7,
+          "endMs": 28424.8
+        },
+        {
+          "word": "المعادلة",
+          "startMs": 28424.8,
+          "endMs": 29056.8
+        },
+        {
+          "word": "الثلاثية:",
+          "startMs": 29056.8,
+          "endMs": 29836.8
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s03"
+    },
+    {
+      "startMs": 29976.8,
+      "endMs": 31774.5,
+      "startFrame": 899,
+      "endFrame": 954,
+      "words": [
+        {
+          "word": "أولاً،",
+          "startMs": 29976.8,
+          "endMs": 30576.0
+        },
+        {
+          "word": "هوك",
+          "startMs": 30576.0,
+          "endMs": 30922.9
+        },
+        {
+          "word": "صادم",
+          "startMs": 30922.9,
+          "endMs": 31348.7
+        },
+        {
+          "word": "برقم",
+          "startMs": 31348.7,
+          "endMs": 31774.5
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s04"
+    },
+    {
+      "startMs": 31774.5,
+      "endMs": 32972.9,
+      "startFrame": 953,
+      "endFrame": 990,
+      "words": [
+        {
+          "word": "أو",
+          "startMs": 31774.5,
+          "endMs": 32042.6
+        },
+        {
+          "word": "حقيقة",
+          "startMs": 32042.6,
+          "endMs": 32547.2
+        },
+        {
+          "word": "تخطف",
+          "startMs": 32547.2,
+          "endMs": 32972.9
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s04"
+    },
+    {
+      "startMs": 32972.9,
+      "endMs": 34360.6,
+      "startFrame": 989,
+      "endFrame": 1031,
+      "words": [
+        {
+          "word": "أول",
+          "startMs": 32972.9,
+          "endMs": 33319.9
+        },
+        {
+          "word": "ثلاث",
+          "startMs": 33319.9,
+          "endMs": 33745.6
+        },
+        {
+          "word": "ثوانٍ.",
+          "startMs": 33745.6,
+          "endMs": 34360.6
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s04"
+    },
+    {
+      "startMs": 34500.6,
+      "endMs": 37239.1,
+      "startFrame": 1035,
+      "endFrame": 1118,
+      "words": [
+        {
+          "word": "ثانياً،",
+          "startMs": 34500.6,
+          "endMs": 35290.9
+        },
+        {
+          "word": "خطوات",
+          "startMs": 35290.9,
+          "endMs": 35879.1
+        },
+        {
+          "word": "عملية",
+          "startMs": 35879.1,
+          "endMs": 36467.2
+        },
+        {
+          "word": "متسلسلة",
+          "startMs": 36467.2,
+          "endMs": 37239.1
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s05"
+    },
+    {
+      "startMs": 37239.1,
+      "endMs": 38580.8,
+      "startFrame": 1117,
+      "endFrame": 1158,
+      "words": [
+        {
+          "word": "بلا",
+          "startMs": 37239.1,
+          "endMs": 37643.5
+        },
+        {
+          "word": "أي",
+          "startMs": 37643.5,
+          "endMs": 37955.9
+        },
+        {
+          "word": "حشو.",
+          "startMs": 37955.9,
+          "endMs": 38580.8
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s05"
+    },
+    {
+      "startMs": 38720.8,
+      "endMs": 40306.2,
+      "startFrame": 1161,
+      "endFrame": 1210,
+      "words": [
+        {
+          "word": "ثالثاً،",
+          "startMs": 38720.8,
+          "endMs": 39389.2
+        },
+        {
+          "word": "نهاية",
+          "startMs": 39389.2,
+          "endMs": 39886.5
+        },
+        {
+          "word": "تدفع",
+          "startMs": 39886.5,
+          "endMs": 40306.2
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s06"
+    },
+    {
+      "startMs": 40306.2,
+      "endMs": 42451.1,
+      "startFrame": 1209,
+      "endFrame": 1274,
+      "words": [
+        {
+          "word": "المشاهد",
+          "startMs": 40306.2,
+          "endMs": 40959.0
+        },
+        {
+          "word": "للحفظ",
+          "startMs": 40959.0,
+          "endMs": 41456.4
+        },
+        {
+          "word": "والمشاركة.",
+          "startMs": 41456.4,
+          "endMs": 42451.1
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s06"
+    },
+    {
+      "startMs": 42591.1,
+      "endMs": 44470.9,
+      "startFrame": 1277,
+      "endFrame": 1335,
+      "words": [
+        {
+          "word": "والسر",
+          "startMs": 42591.1,
+          "endMs": 43076.2
+        },
+        {
+          "word": "الأقوى:",
+          "startMs": 43076.2,
+          "endMs": 43803.9
+        },
+        {
+          "word": "اطلب",
+          "startMs": 43803.9,
+          "endMs": 44213.2
+        },
+        {
+          "word": "من",
+          "startMs": 44213.2,
+          "endMs": 44470.9
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s07"
+    },
+    {
+      "startMs": 44470.9,
+      "endMs": 46690.2,
+      "startFrame": 1334,
+      "endFrame": 1401,
+      "words": [
+        {
+          "word": "Gemini",
+          "startMs": 44470.9,
+          "endMs": 45159.1
+        },
+        {
+          "word": "تقسيم",
+          "startMs": 45159.1,
+          "endMs": 45644.2
+        },
+        {
+          "word": "السكريبت",
+          "startMs": 45644.2,
+          "endMs": 46356.7
+        },
+        {
+          "word": "إلى",
+          "startMs": 46356.7,
+          "endMs": 46690.2
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s07"
+    },
+    {
+      "startMs": 46690.2,
+      "endMs": 48645.7,
+      "startFrame": 1400,
+      "endFrame": 1460,
+      "words": [
+        {
+          "word": "مشاهد",
+          "startMs": 46690.2,
+          "endMs": 47175.3
+        },
+        {
+          "word": "بالثانية،",
+          "startMs": 47175.3,
+          "endMs": 48054.5
+        },
+        {
+          "word": "مع",
+          "startMs": 48054.5,
+          "endMs": 48312.2
+        },
+        {
+          "word": "وصف",
+          "startMs": 48312.2,
+          "endMs": 48645.7
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s07"
+    },
+    {
+      "startMs": 48645.7,
+      "endMs": 51253.1,
+      "startFrame": 1459,
+      "endFrame": 1538,
+      "words": [
+        {
+          "word": "حركة",
+          "startMs": 48645.7,
+          "endMs": 49055.0
+        },
+        {
+          "word": "كل",
+          "startMs": 49055.0,
+          "endMs": 49312.7
+        },
+        {
+          "word": "بطاقة",
+          "startMs": 49312.7,
+          "endMs": 49797.8
+        },
+        {
+          "word": "وزاوية",
+          "startMs": 49797.8,
+          "endMs": 50358.7
+        },
+        {
+          "word": "الكاميرا.",
+          "startMs": 50358.7,
+          "endMs": 51253.1
+        }
+      ],
+      "chapterId": "CH.01",
+      "sentenceId": "ch01_s07"
+    },
+    {
+      "startMs": 51573.1,
+      "endMs": 53734.9,
+      "startFrame": 1547,
+      "endFrame": 1613,
+      "words": [
+        {
+          "word": "الخطوة",
+          "startMs": 51573.1,
+          "endMs": 52109.9
+        },
+        {
+          "word": "الثانية:",
+          "startMs": 52109.9,
+          "endMs": 52878.9
+        },
+        {
+          "word": "تحويل",
+          "startMs": 52878.9,
+          "endMs": 53343.2
+        },
+        {
+          "word": "النص",
+          "startMs": 53343.2,
+          "endMs": 53734.9
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s01"
+    },
+    {
+      "startMs": 53734.9,
+      "endMs": 55301.8,
+      "startFrame": 1612,
+      "endFrame": 1660,
+      "words": [
+        {
+          "word": "إلى",
+          "startMs": 53734.9,
+          "endMs": 54054.1
+        },
+        {
+          "word": "صوت",
+          "startMs": 54054.1,
+          "endMs": 54373.3
+        },
+        {
+          "word": "استوديو",
+          "startMs": 54373.3,
+          "endMs": 54982.7
+        },
+        {
+          "word": "عبر",
+          "startMs": 54982.7,
+          "endMs": 55301.8
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s01"
+    },
+    {
+      "startMs": 55301.8,
+      "endMs": 57080.6,
+      "startFrame": 1659,
+      "endFrame": 1713,
+      "words": [
+        {
+          "word": "Google",
+          "startMs": 55301.8,
+          "endMs": 55960.5
+        },
+        {
+          "word": "AI",
+          "startMs": 55960.5,
+          "endMs": 56247.8
+        },
+        {
+          "word": "Studio.",
+          "startMs": 56247.8,
+          "endMs": 57080.6
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s01"
+    },
+    {
+      "startMs": 57220.6,
+      "endMs": 59054.1,
+      "startFrame": 1716,
+      "endFrame": 1772,
+      "words": [
+        {
+          "word": "خذ",
+          "startMs": 57220.6,
+          "endMs": 57506.6
+        },
+        {
+          "word": "سكريبتك",
+          "startMs": 57506.6,
+          "endMs": 58213.1
+        },
+        {
+          "word": "كما",
+          "startMs": 58213.1,
+          "endMs": 58583.1
+        },
+        {
+          "word": "هو،",
+          "startMs": 58583.1,
+          "endMs": 59054.1
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s02"
+    },
+    {
+      "startMs": 59054.1,
+      "endMs": 61678.2,
+      "startFrame": 1771,
+      "endFrame": 1851,
+      "words": [
+        {
+          "word": "اختر",
+          "startMs": 59054.1,
+          "endMs": 59508.3
+        },
+        {
+          "word": "نبرة",
+          "startMs": 59508.3,
+          "endMs": 59962.4
+        },
+        {
+          "word": "صوت",
+          "startMs": 59962.4,
+          "endMs": 60332.5
+        },
+        {
+          "word": "عميقة",
+          "startMs": 60332.5,
+          "endMs": 60870.8
+        },
+        {
+          "word": "وواثقة،",
+          "startMs": 60870.8,
+          "endMs": 61678.2
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s02"
+    },
+    {
+      "startMs": 61678.2,
+      "endMs": 63999.4,
+      "startFrame": 1850,
+      "endFrame": 1920,
+      "words": [
+        {
+          "word": "واضبط",
+          "startMs": 61678.2,
+          "endMs": 62216.4
+        },
+        {
+          "word": "الإيقاع",
+          "startMs": 62216.4,
+          "endMs": 62922.9
+        },
+        {
+          "word": "ليكون",
+          "startMs": 62922.9,
+          "endMs": 63461.2
+        },
+        {
+          "word": "سريعاً",
+          "startMs": 63461.2,
+          "endMs": 63999.4
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s02"
+    },
+    {
+      "startMs": 63999.4,
+      "endMs": 66270.2,
+      "startFrame": 1919,
+      "endFrame": 1989,
+      "words": [
+        {
+          "word": "وحماسياً",
+          "startMs": 63999.4,
+          "endMs": 64705.9
+        },
+        {
+          "word": "بلا",
+          "startMs": 64705.9,
+          "endMs": 65076.0
+        },
+        {
+          "word": "وقفات",
+          "startMs": 65076.0,
+          "endMs": 65614.2
+        },
+        {
+          "word": "مملة.",
+          "startMs": 65614.2,
+          "endMs": 66270.2
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s02"
+    },
+    {
+      "startMs": 66410.2,
+      "endMs": 68361.1,
+      "startFrame": 1992,
+      "endFrame": 2051,
+      "words": [
+        {
+          "word": "بضغطة",
+          "startMs": 66410.2,
+          "endMs": 67016.3
+        },
+        {
+          "word": "واحدة",
+          "startMs": 67016.3,
+          "endMs": 67622.4
+        },
+        {
+          "word": "أو",
+          "startMs": 67622.4,
+          "endMs": 67944.4
+        },
+        {
+          "word": "عبر",
+          "startMs": 67944.4,
+          "endMs": 68361.1
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s03"
+    },
+    {
+      "startMs": 68361.1,
+      "endMs": 70293.0,
+      "startFrame": 2050,
+      "endFrame": 2109,
+      "words": [
+        {
+          "word": "الـ",
+          "startMs": 68361.1,
+          "endMs": 68777.8
+        },
+        {
+          "word": "API",
+          "startMs": 68777.8,
+          "endMs": 69364.9
+        },
+        {
+          "word": "تحصل",
+          "startMs": 69364.9,
+          "endMs": 69876.3
+        },
+        {
+          "word": "على",
+          "startMs": 69876.3,
+          "endMs": 70293.0
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s03"
+    },
+    {
+      "startMs": 70293.0,
+      "endMs": 72906.7,
+      "startFrame": 2108,
+      "endFrame": 2188,
+      "words": [
+        {
+          "word": "تعليق",
+          "startMs": 70293.0,
+          "endMs": 70899.1
+        },
+        {
+          "word": "صوتي",
+          "startMs": 70899.1,
+          "endMs": 71410.4
+        },
+        {
+          "word": "احترافي",
+          "startMs": 71410.4,
+          "endMs": 72205.9
+        },
+        {
+          "word": "يتزامن",
+          "startMs": 72205.9,
+          "endMs": 72906.7
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s03"
+    },
+    {
+      "startMs": 72906.7,
+      "endMs": 75937.1,
+      "startFrame": 2187,
+      "endFrame": 2279,
+      "words": [
+        {
+          "word": "بالملي",
+          "startMs": 72906.7,
+          "endMs": 73607.5
+        },
+        {
+          "word": "ثانية…",
+          "startMs": 73607.5,
+          "endMs": 74440.8
+        },
+        {
+          "word": "بدون",
+          "startMs": 74440.8,
+          "endMs": 74952.2
+        },
+        {
+          "word": "مايكروفون",
+          "startMs": 74952.2,
+          "endMs": 75937.1
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s03"
+    },
+    {
+      "startMs": 75937.1,
+      "endMs": 78304.6,
+      "startFrame": 2278,
+      "endFrame": 2350,
+      "words": [
+        {
+          "word": "وبدون",
+          "startMs": 75937.1,
+          "endMs": 76543.2
+        },
+        {
+          "word": "أي",
+          "startMs": 76543.2,
+          "endMs": 76865.2
+        },
+        {
+          "word": "اشتراك",
+          "startMs": 76865.2,
+          "endMs": 77566.0
+        },
+        {
+          "word": "شهري.",
+          "startMs": 77566.0,
+          "endMs": 78304.6
+        }
+      ],
+      "chapterId": "CH.02",
+      "sentenceId": "ch02_s03"
+    },
+    {
+      "startMs": 78624.6,
+      "endMs": 80291.5,
+      "startFrame": 2358,
+      "endFrame": 2409,
+      "words": [
+        {
+          "word": "الخطوة",
+          "startMs": 78624.6,
+          "endMs": 79091.9
+        },
+        {
+          "word": "الثالثة",
+          "startMs": 79091.9,
+          "endMs": 79622.2
+        },
+        {
+          "word": "والأقوى:",
+          "startMs": 79622.2,
+          "endMs": 80291.5
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s01"
+    },
+    {
+      "startMs": 80291.5,
+      "endMs": 82097.3,
+      "startFrame": 2408,
+      "endFrame": 2463,
+      "words": [
+        {
+          "word": "بناء",
+          "startMs": 80291.5,
+          "endMs": 80632.5
+        },
+        {
+          "word": "الموشن",
+          "startMs": 80632.5,
+          "endMs": 81099.7
+        },
+        {
+          "word": "جرافيك",
+          "startMs": 81099.7,
+          "endMs": 81566.9
+        },
+        {
+          "word": "والرندر",
+          "startMs": 81566.9,
+          "endMs": 82097.3
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s01"
+    },
+    {
+      "startMs": 82097.3,
+      "endMs": 84607.8,
+      "startFrame": 2462,
+      "endFrame": 2539,
+      "words": [
+        {
+          "word": "السحابي",
+          "startMs": 82097.3,
+          "endMs": 82627.7
+        },
+        {
+          "word": "عبر",
+          "startMs": 82627.7,
+          "endMs": 82905.5
+        },
+        {
+          "word": "Google",
+          "startMs": 82905.5,
+          "endMs": 83478.8
+        },
+        {
+          "word": "Antigravity.",
+          "startMs": 83478.8,
+          "endMs": 84607.8
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s01"
+    },
+    {
+      "startMs": 84747.8,
+      "endMs": 86505.5,
+      "startFrame": 2542,
+      "endFrame": 2596,
+      "words": [
+        {
+          "word": "هنا",
+          "startMs": 84747.8,
+          "endMs": 85123.2
+        },
+        {
+          "word": "يحدث",
+          "startMs": 85123.2,
+          "endMs": 85584.0
+        },
+        {
+          "word": "السحر",
+          "startMs": 85584.0,
+          "endMs": 86130.1
+        },
+        {
+          "word": "كله",
+          "startMs": 86130.1,
+          "endMs": 86505.5
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s02"
+    },
+    {
+      "startMs": 86505.5,
+      "endMs": 88058.5,
+      "startFrame": 2595,
+      "endFrame": 2642,
+      "words": [
+        {
+          "word": "في",
+          "startMs": 86505.5,
+          "endMs": 86795.6
+        },
+        {
+          "word": "السحابة",
+          "startMs": 86795.6,
+          "endMs": 87512.4
+        },
+        {
+          "word": "بينما",
+          "startMs": 87512.4,
+          "endMs": 88058.5
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s02"
+    },
+    {
+      "startMs": 88058.5,
+      "endMs": 89816.2,
+      "startFrame": 2641,
+      "endFrame": 2695,
+      "words": [
+        {
+          "word": "هاتفك",
+          "startMs": 88058.5,
+          "endMs": 88604.6
+        },
+        {
+          "word": "بارد",
+          "startMs": 88604.6,
+          "endMs": 89065.3
+        },
+        {
+          "word": "تماماً!",
+          "startMs": 89065.3,
+          "endMs": 89816.2
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s02"
+    },
+    {
+      "startMs": 89956.2,
+      "endMs": 92230.0,
+      "startFrame": 2698,
+      "endFrame": 2767,
+      "words": [
+        {
+          "word": "أولاً:",
+          "startMs": 89956.2,
+          "endMs": 90653.0
+        },
+        {
+          "word": "تسلّمه",
+          "startMs": 90653.0,
+          "endMs": 91239.8
+        },
+        {
+          "word": "ملف",
+          "startMs": 91239.8,
+          "endMs": 91643.2
+        },
+        {
+          "word": "هويتك",
+          "startMs": 91643.2,
+          "endMs": 92230.0
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s03"
+    },
+    {
+      "startMs": 92230.0,
+      "endMs": 94100.4,
+      "startFrame": 2766,
+      "endFrame": 2824,
+      "words": [
+        {
+          "word": "مرة",
+          "startMs": 92230.0,
+          "endMs": 92633.4
+        },
+        {
+          "word": "واحدة",
+          "startMs": 92633.4,
+          "endMs": 93220.2
+        },
+        {
+          "word": "ألوانك،",
+          "startMs": 93220.2,
+          "endMs": 94100.4
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s03"
+    },
+    {
+      "startMs": 94100.4,
+      "endMs": 96850.9,
+      "startFrame": 2823,
+      "endFrame": 2906,
+      "words": [
+        {
+          "word": "خطك",
+          "startMs": 94100.4,
+          "endMs": 94503.8
+        },
+        {
+          "word": "العربي،",
+          "startMs": 94503.8,
+          "endMs": 95384.0
+        },
+        {
+          "word": "شعارك،",
+          "startMs": 95384.0,
+          "endMs": 96172.5
+        },
+        {
+          "word": "ومفتاح",
+          "startMs": 96172.5,
+          "endMs": 96850.9
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s03"
+    },
+    {
+      "startMs": 96850.9,
+      "endMs": 99418.1,
+      "startFrame": 2905,
+      "endFrame": 2983,
+      "words": [
+        {
+          "word": "الصوت",
+          "startMs": 96850.9,
+          "endMs": 97437.7
+        },
+        {
+          "word": "ليحفظ",
+          "startMs": 97437.7,
+          "endMs": 98024.5
+        },
+        {
+          "word": "بصمتك",
+          "startMs": 98024.5,
+          "endMs": 98611.3
+        },
+        {
+          "word": "دائماً.",
+          "startMs": 98611.3,
+          "endMs": 99418.1
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s03"
+    },
+    {
+      "startMs": 99558.1,
+      "endMs": 101610.4,
+      "startFrame": 2986,
+      "endFrame": 3049,
+      "words": [
+        {
+          "word": "ثانياً:",
+          "startMs": 99558.1,
+          "endMs": 100216.7
+        },
+        {
+          "word": "تلصق",
+          "startMs": 100216.7,
+          "endMs": 100630.2
+        },
+        {
+          "word": "له",
+          "startMs": 100630.2,
+          "endMs": 100890.6
+        },
+        {
+          "word": "البرومبت",
+          "startMs": 100890.6,
+          "endMs": 101610.4
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 101610.4,
+      "endMs": 103377.8,
+      "startFrame": 3048,
+      "endFrame": 3102,
+      "words": [
+        {
+          "word": "الهندسي",
+          "startMs": 101610.4,
+          "endMs": 102253.6
+        },
+        {
+          "word": "من",
+          "startMs": 102253.6,
+          "endMs": 102514.0
+        },
+        {
+          "word": "Gemini،",
+          "startMs": 102514.0,
+          "endMs": 103377.8
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 103377.8,
+      "endMs": 105016.5,
+      "startFrame": 3101,
+      "endFrame": 3151,
+      "words": [
+        {
+          "word": "فيكتب",
+          "startMs": 103377.8,
+          "endMs": 103867.9
+        },
+        {
+          "word": "الكود",
+          "startMs": 103867.9,
+          "endMs": 104358.0
+        },
+        {
+          "word": "بنفسه،",
+          "startMs": 104358.0,
+          "endMs": 105016.5
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 105016.5,
+      "endMs": 107865.2,
+      "startFrame": 3150,
+      "endFrame": 3236,
+      "words": [
+        {
+          "word": "يبني",
+          "startMs": 105016.5,
+          "endMs": 105430.0
+        },
+        {
+          "word": "البطاقات",
+          "startMs": 105430.0,
+          "endMs": 106149.9
+        },
+        {
+          "word": "بعمق",
+          "startMs": 106149.9,
+          "endMs": 106563.4
+        },
+        {
+          "word": "ثلاثي",
+          "startMs": 106563.4,
+          "endMs": 107053.5
+        },
+        {
+          "word": "الأبعاد،",
+          "startMs": 107053.5,
+          "endMs": 107865.2
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 107865.2,
+      "endMs": 110361.6,
+      "startFrame": 3235,
+      "endFrame": 3311,
+      "words": [
+        {
+          "word": "يركّب",
+          "startMs": 107865.2,
+          "endMs": 108278.7
+        },
+        {
+          "word": "ترجمة",
+          "startMs": 108278.7,
+          "endMs": 108768.8
+        },
+        {
+          "word": "الكاريوكي",
+          "startMs": 108768.8,
+          "endMs": 109565.2
+        },
+        {
+          "word": "المتزامنة",
+          "startMs": 109565.2,
+          "endMs": 110361.6
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 110361.6,
+      "endMs": 111464.3,
+      "startFrame": 3310,
+      "endFrame": 3344,
+      "words": [
+        {
+          "word": "مع",
+          "startMs": 110361.6,
+          "endMs": 110621.9
+        },
+        {
+          "word": "كل",
+          "startMs": 110621.9,
+          "endMs": 110882.3
+        },
+        {
+          "word": "كلمة،",
+          "startMs": 110882.3,
+          "endMs": 111464.3
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 111464.3,
+      "endMs": 113807.5,
+      "startFrame": 3343,
+      "endFrame": 3415,
+      "words": [
+        {
+          "word": "ويدمج",
+          "startMs": 111464.3,
+          "endMs": 111954.4
+        },
+        {
+          "word": "المؤثرات",
+          "startMs": 111954.4,
+          "endMs": 112674.2
+        },
+        {
+          "word": "الصوتية",
+          "startMs": 112674.2,
+          "endMs": 113317.5
+        },
+        {
+          "word": "ليخرج",
+          "startMs": 113317.5,
+          "endMs": 113807.5
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 113807.5,
+      "endMs": 116365.2,
+      "startFrame": 3414,
+      "endFrame": 3491,
+      "words": [
+        {
+          "word": "لك",
+          "startMs": 113807.5,
+          "endMs": 114067.9
+        },
+        {
+          "word": "الفيديو",
+          "startMs": 114067.9,
+          "endMs": 114711.1
+        },
+        {
+          "word": "جاهزاً",
+          "startMs": 114711.1,
+          "endMs": 115201.2
+        },
+        {
+          "word": "بجودة",
+          "startMs": 115201.2,
+          "endMs": 115691.3
+        },
+        {
+          "word": "كاملة.",
+          "startMs": 115691.3,
+          "endMs": 116365.2
+        }
+      ],
+      "chapterId": "CH.03",
+      "sentenceId": "ch03_s04"
+    },
+    {
+      "startMs": 116685.2,
+      "endMs": 118422.2,
+      "startFrame": 3500,
+      "endFrame": 3553,
+      "words": [
+        {
+          "word": "الخطوة",
+          "startMs": 116685.2,
+          "endMs": 117254.0
+        },
+        {
+          "word": "الرابعة",
+          "startMs": 117254.0,
+          "endMs": 117899.6
+        },
+        {
+          "word": "هي",
+          "startMs": 117899.6,
+          "endMs": 118160.9
+        },
+        {
+          "word": "ما",
+          "startMs": 118160.9,
+          "endMs": 118422.2
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s01"
+    },
+    {
+      "startMs": 118422.2,
+      "endMs": 120789.5,
+      "startFrame": 3552,
+      "endFrame": 3624,
+      "words": [
+        {
+          "word": "يفصل",
+          "startMs": 118422.2,
+          "endMs": 118837.3
+        },
+        {
+          "word": "بين",
+          "startMs": 118837.3,
+          "endMs": 119175.4
+        },
+        {
+          "word": "الهواة",
+          "startMs": 119175.4,
+          "endMs": 119744.2
+        },
+        {
+          "word": "والمحترفين:",
+          "startMs": 119744.2,
+          "endMs": 120789.5
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s01"
+    },
+    {
+      "startMs": 120789.5,
+      "endMs": 123378.1,
+      "startFrame": 3623,
+      "endFrame": 3702,
+      "words": [
+        {
+          "word": "المراجعة",
+          "startMs": 120789.5,
+          "endMs": 121511.9
+        },
+        {
+          "word": "والتغليف",
+          "startMs": 121511.9,
+          "endMs": 122234.4
+        },
+        {
+          "word": "مع",
+          "startMs": 122234.4,
+          "endMs": 122495.7
+        },
+        {
+          "word": "Gemini.",
+          "startMs": 122495.7,
+          "endMs": 123378.1
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s01"
+    },
+    {
+      "startMs": 123518.1,
+      "endMs": 124784.6,
+      "startFrame": 3705,
+      "endFrame": 3744,
+      "words": [
+        {
+          "word": "قبل",
+          "startMs": 123518.1,
+          "endMs": 123799.5
+        },
+        {
+          "word": "أن",
+          "startMs": 123799.5,
+          "endMs": 124017.0
+        },
+        {
+          "word": "تضغط",
+          "startMs": 124017.0,
+          "endMs": 124362.5
+        },
+        {
+          "word": "نشر،",
+          "startMs": 124362.5,
+          "endMs": 124784.6
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s02"
+    },
+    {
+      "startMs": 124784.6,
+      "endMs": 126102.4,
+      "startFrame": 3743,
+      "endFrame": 3784,
+      "words": [
+        {
+          "word": "اعرض",
+          "startMs": 124784.6,
+          "endMs": 125130.1
+        },
+        {
+          "word": "عليه",
+          "startMs": 125130.1,
+          "endMs": 125475.5
+        },
+        {
+          "word": "لقطات",
+          "startMs": 125475.5,
+          "endMs": 125884.9
+        },
+        {
+          "word": "من",
+          "startMs": 125884.9,
+          "endMs": 126102.4
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s02"
+    },
+    {
+      "startMs": 126102.4,
+      "endMs": 128418.0,
+      "startFrame": 3783,
+      "endFrame": 3853,
+      "words": [
+        {
+          "word": "الفيديو",
+          "startMs": 126102.4,
+          "endMs": 126639.7
+        },
+        {
+          "word": "ليفحص",
+          "startMs": 126639.7,
+          "endMs": 127049.1
+        },
+        {
+          "word": "اتصال",
+          "startMs": 127049.1,
+          "endMs": 127458.5
+        },
+        {
+          "word": "الخط",
+          "startMs": 127458.5,
+          "endMs": 127803.9
+        },
+        {
+          "word": "العربي،",
+          "startMs": 127803.9,
+          "endMs": 128418.0
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s02"
+    },
+    {
+      "startMs": 128418.0,
+      "endMs": 130733.6,
+      "startFrame": 3852,
+      "endFrame": 3923,
+      "words": [
+        {
+          "word": "الهوامش",
+          "startMs": 128418.0,
+          "endMs": 128955.3
+        },
+        {
+          "word": "الآمنة،",
+          "startMs": 128955.3,
+          "endMs": 129569.4
+        },
+        {
+          "word": "وتباين",
+          "startMs": 129569.4,
+          "endMs": 130042.8
+        },
+        {
+          "word": "الألوان.",
+          "startMs": 130042.8,
+          "endMs": 130733.6
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s02"
+    },
+    {
+      "startMs": 130873.6,
+      "endMs": 132176.9,
+      "startFrame": 3926,
+      "endFrame": 3966,
+      "words": [
+        {
+          "word": "ثم",
+          "startMs": 130873.6,
+          "endMs": 131111.9
+        },
+        {
+          "word": "اطلب",
+          "startMs": 131111.9,
+          "endMs": 131490.2
+        },
+        {
+          "word": "منه",
+          "startMs": 131490.2,
+          "endMs": 131798.5
+        },
+        {
+          "word": "فكرة",
+          "startMs": 131798.5,
+          "endMs": 132176.9
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s03"
+    },
+    {
+      "startMs": 132176.9,
+      "endMs": 133536.3,
+      "startFrame": 3965,
+      "endFrame": 4007,
+      "words": [
+        {
+          "word": "غلاف",
+          "startMs": 132176.9,
+          "endMs": 132555.3
+        },
+        {
+          "word": "تخطف",
+          "startMs": 132555.3,
+          "endMs": 132933.7
+        },
+        {
+          "word": "العين،",
+          "startMs": 132933.7,
+          "endMs": 133536.3
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s03"
+    },
+    {
+      "startMs": 133536.3,
+      "endMs": 135105.8,
+      "startFrame": 4006,
+      "endFrame": 4054,
+      "words": [
+        {
+          "word": "وعنواناً",
+          "startMs": 133536.3,
+          "endMs": 134124.9
+        },
+        {
+          "word": "قوياً،",
+          "startMs": 134124.9,
+          "endMs": 134657.4
+        },
+        {
+          "word": "ووصفاً",
+          "startMs": 134657.4,
+          "endMs": 135105.8
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s03"
+    },
+    {
+      "startMs": 135105.8,
+      "endMs": 136899.6,
+      "startFrame": 4053,
+      "endFrame": 4107,
+      "words": [
+        {
+          "word": "متوافقاً",
+          "startMs": 135105.8,
+          "endMs": 135694.4
+        },
+        {
+          "word": "مع",
+          "startMs": 135694.4,
+          "endMs": 135932.7
+        },
+        {
+          "word": "الخوارزمية.",
+          "startMs": 135932.7,
+          "endMs": 136899.6
+        }
+      ],
+      "chapterId": "CH.04",
+      "sentenceId": "ch04_s03"
+    },
+    {
+      "startMs": 137219.6,
+      "endMs": 139604.8,
+      "startFrame": 4116,
+      "endFrame": 4189,
+      "words": [
+        {
+          "word": "هذه",
+          "startMs": 137219.6,
+          "endMs": 137509.5
+        },
+        {
+          "word": "هي",
+          "startMs": 137509.5,
+          "endMs": 137733.5
+        },
+        {
+          "word": "المنظومة",
+          "startMs": 137733.5,
+          "endMs": 138352.9
+        },
+        {
+          "word": "الذهبية",
+          "startMs": 138352.9,
+          "endMs": 138906.3
+        },
+        {
+          "word": "الكاملة:",
+          "startMs": 138906.3,
+          "endMs": 139604.8
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s01"
+    },
+    {
+      "startMs": 139604.8,
+      "endMs": 142140.1,
+      "startFrame": 4188,
+      "endFrame": 4265,
+      "words": [
+        {
+          "word": "Gemini",
+          "startMs": 139604.8,
+          "endMs": 140203.0
+        },
+        {
+          "word": "للعقل",
+          "startMs": 140203.0,
+          "endMs": 140624.7
+        },
+        {
+          "word": "والسكريبت",
+          "startMs": 140624.7,
+          "endMs": 141309.9
+        },
+        {
+          "word": "والمراجعة،",
+          "startMs": 141309.9,
+          "endMs": 142140.1
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s01"
+    },
+    {
+      "startMs": 142140.1,
+      "endMs": 144164.2,
+      "startFrame": 4264,
+      "endFrame": 4325,
+      "words": [
+        {
+          "word": "Google",
+          "startMs": 142140.1,
+          "endMs": 142738.4
+        },
+        {
+          "word": "AI",
+          "startMs": 142738.4,
+          "endMs": 142999.3
+        },
+        {
+          "word": "Studio",
+          "startMs": 142999.3,
+          "endMs": 143597.6
+        },
+        {
+          "word": "للصوت،",
+          "startMs": 143597.6,
+          "endMs": 144164.2
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s01"
+    },
+    {
+      "startMs": 144164.2,
+      "endMs": 147619.3,
+      "startFrame": 4324,
+      "endFrame": 4429,
+      "words": [
+        {
+          "word": "وGoogle",
+          "startMs": 144164.2,
+          "endMs": 144846.8
+        },
+        {
+          "word": "Antigravity",
+          "startMs": 144846.8,
+          "endMs": 145866.7
+        },
+        {
+          "word": "للموشن",
+          "startMs": 145866.7,
+          "endMs": 146354.3
+        },
+        {
+          "word": "والرندر",
+          "startMs": 146354.3,
+          "endMs": 146907.7
+        },
+        {
+          "word": "السحابي.",
+          "startMs": 146907.7,
+          "endMs": 147619.3
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s01"
+    },
+    {
+      "startMs": 147759.3,
+      "endMs": 149440.6,
+      "startFrame": 4432,
+      "endFrame": 4484,
+      "words": [
+        {
+          "word": "من",
+          "startMs": 147759.3,
+          "endMs": 147999.5
+        },
+        {
+          "word": "الفكرة",
+          "startMs": 147999.5,
+          "endMs": 148522.3
+        },
+        {
+          "word": "إلى",
+          "startMs": 148522.3,
+          "endMs": 148833.1
+        },
+        {
+          "word": "النشر،",
+          "startMs": 148833.1,
+          "endMs": 149440.6
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s02"
+    },
+    {
+      "startMs": 149440.6,
+      "endMs": 151672.8,
+      "startFrame": 4483,
+      "endFrame": 4551,
+      "words": [
+        {
+          "word": "من",
+          "startMs": 149440.6,
+          "endMs": 149680.8
+        },
+        {
+          "word": "هاتفك",
+          "startMs": 149680.8,
+          "endMs": 150132.9
+        },
+        {
+          "word": "فقط،",
+          "startMs": 150132.9,
+          "endMs": 150599.1
+        },
+        {
+          "word": "وبصفر",
+          "startMs": 150599.1,
+          "endMs": 151051.2
+        },
+        {
+          "word": "دولار.",
+          "startMs": 151051.2,
+          "endMs": 151672.8
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s02"
+    },
+    {
+      "startMs": 151812.8,
+      "endMs": 153441.8,
+      "startFrame": 4554,
+      "endFrame": 4604,
+      "words": [
+        {
+          "word": "احفظ",
+          "startMs": 151812.8,
+          "endMs": 152156.5
+        },
+        {
+          "word": "الفيديو",
+          "startMs": 152156.5,
+          "endMs": 152691.0
+        },
+        {
+          "word": "الآن",
+          "startMs": 152691.0,
+          "endMs": 153034.6
+        },
+        {
+          "word": "لتعود",
+          "startMs": 153034.6,
+          "endMs": 153441.8
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s03"
+    },
+    {
+      "startMs": 153441.8,
+      "endMs": 154740.0,
+      "startFrame": 4603,
+      "endFrame": 4643,
+      "words": [
+        {
+          "word": "إليه",
+          "startMs": 153441.8,
+          "endMs": 153785.5
+        },
+        {
+          "word": "وقت",
+          "startMs": 153785.5,
+          "endMs": 154065.5
+        },
+        {
+          "word": "التطبيق،",
+          "startMs": 154065.5,
+          "endMs": 154740.0
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s03"
+    },
+    {
+      "startMs": 154740.0,
+      "endMs": 156241.7,
+      "startFrame": 4642,
+      "endFrame": 4688,
+      "words": [
+        {
+          "word": "وأرسله",
+          "startMs": 154740.0,
+          "endMs": 155210.9
+        },
+        {
+          "word": "لصديقك",
+          "startMs": 155210.9,
+          "endMs": 155681.7
+        },
+        {
+          "word": "الذي",
+          "startMs": 155681.7,
+          "endMs": 156025.4
+        },
+        {
+          "word": "ما",
+          "startMs": 156025.4,
+          "endMs": 156241.7
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s03"
+    },
+    {
+      "startMs": 156241.7,
+      "endMs": 157399.8,
+      "startFrame": 4687,
+      "endFrame": 4722,
+      "words": [
+        {
+          "word": "زال",
+          "startMs": 156241.7,
+          "endMs": 156521.7
+        },
+        {
+          "word": "يؤجل",
+          "startMs": 156521.7,
+          "endMs": 156865.3
+        },
+        {
+          "word": "البداية",
+          "startMs": 156865.3,
+          "endMs": 157399.8
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s03"
+    },
+    {
+      "startMs": 157399.8,
+      "endMs": 158901.6,
+      "startFrame": 4721,
+      "endFrame": 4768,
+      "words": [
+        {
+          "word": "بحجة",
+          "startMs": 157399.8,
+          "endMs": 157743.5
+        },
+        {
+          "word": "ضعف",
+          "startMs": 157743.5,
+          "endMs": 158023.4
+        },
+        {
+          "word": "الإمكانيات.",
+          "startMs": 158023.4,
+          "endMs": 158901.6
+        }
+      ],
+      "chapterId": "CH.05",
+      "sentenceId": "ch05_s03"
+    }
+  ]
+}

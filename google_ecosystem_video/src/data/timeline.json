@@ -1,0 +1,332 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceDurationMs": 158901.6,
+  "voiceFrames": 4768,
+  "outroPadFrames": 45,
+  "durationInFrames": 4813,
+  "durationSec": 160.43,
+  "voiceModel": "gemini-3.8-flash-tts",
+  "voiceName": "Charon",
+  "chapters": [
+    {
+      "id": "CH.00",
+      "hudLabel": "CH.00 الخطة",
+      "title": "الصدمة والوعد",
+      "startMs": 0.0,
+      "endMs": 18515.5,
+      "visualEndMs": 18835.5,
+      "startFrame": 0,
+      "endFrame": 555,
+      "visualEndFrame": 565,
+      "sentences": [
+        {
+          "id": "ch00_s01",
+          "text": "الكل يحدثك عن صناعة المحتوى بالذكاء الاصطناعي، لكنهم يخفون عنك الحقيقة:",
+          "startMs": 0.0,
+          "endMs": 4781.1,
+          "durationMs": 4781.1,
+          "startFrame": 0,
+          "endFrame": 143,
+          "wordCount": 11
+        },
+        {
+          "id": "ch00_s02",
+          "text": "الاشتراكات المدفوعة تبدأ من ستين دولاراً شهرياً وتحتاج حاسوباً قوياً!",
+          "startMs": 4921.1,
+          "endMs": 9981.2,
+          "durationMs": 5060.0,
+          "startFrame": 148,
+          "endFrame": 299,
+          "wordCount": 10
+        },
+        {
+          "id": "ch00_s03",
+          "text": "في دقيقتين فقط، سأكشف لك الطريقة الكاملة لصناعة هذا الفيديو بالذات.",
+          "startMs": 10121.2,
+          "endMs": 14749.0,
+          "durationMs": 4627.8,
+          "startFrame": 304,
+          "endFrame": 442,
+          "wordCount": 11
+        },
+        {
+          "id": "ch00_s04",
+          "text": "من هاتفك، بأدوات جوجل فقط، وبصفر دولار.",
+          "startMs": 14889.0,
+          "endMs": 18515.5,
+          "durationMs": 3626.6,
+          "startFrame": 447,
+          "endFrame": 555,
+          "wordCount": 7
+        }
+      ]
+    },
+    {
+      "id": "CH.01",
+      "hudLabel": "CH.01 السكريبت",
+      "title": "سر كتابة السكريبت في Gemini",
+      "startMs": 18835.5,
+      "endMs": 51253.1,
+      "visualEndMs": 51573.1,
+      "startFrame": 565,
+      "endFrame": 1538,
+      "visualEndFrame": 1547,
+      "sentences": [
+        {
+          "id": "ch01_s01",
+          "text": "الخطوة الأولى هي الأساس: هندسة السكريبت القوي في Gemini.",
+          "startMs": 18835.5,
+          "endMs": 22943.9,
+          "durationMs": 4108.4,
+          "startFrame": 565,
+          "endFrame": 688,
+          "wordCount": 9
+        },
+        {
+          "id": "ch01_s02",
+          "text": "أكبر خطأ أن تكتب له «أعطني فكرة فيديو» وتنتظر معجزة!",
+          "startMs": 23083.9,
+          "endMs": 26886.3,
+          "durationMs": 3802.4,
+          "startFrame": 693,
+          "endFrame": 807,
+          "wordCount": 10
+        },
+        {
+          "id": "ch01_s03",
+          "text": "بدلاً من ذلك، أعطه المعادلة الثلاثية:",
+          "startMs": 27026.3,
+          "endMs": 29836.8,
+          "durationMs": 2810.5,
+          "startFrame": 811,
+          "endFrame": 895,
+          "wordCount": 6
+        },
+        {
+          "id": "ch01_s04",
+          "text": "أولاً، هوك صادم برقم أو حقيقة تخطف أول ثلاث ثوانٍ.",
+          "startMs": 29976.8,
+          "endMs": 34360.6,
+          "durationMs": 4383.8,
+          "startFrame": 899,
+          "endFrame": 1031,
+          "wordCount": 10
+        },
+        {
+          "id": "ch01_s05",
+          "text": "ثانياً، خطوات عملية متسلسلة بلا أي حشو.",
+          "startMs": 34500.6,
+          "endMs": 38580.8,
+          "durationMs": 4080.2,
+          "startFrame": 1035,
+          "endFrame": 1157,
+          "wordCount": 7
+        },
+        {
+          "id": "ch01_s06",
+          "text": "ثالثاً، نهاية تدفع المشاهد للحفظ والمشاركة.",
+          "startMs": 38720.8,
+          "endMs": 42451.1,
+          "durationMs": 3730.3,
+          "startFrame": 1162,
+          "endFrame": 1274,
+          "wordCount": 6
+        },
+        {
+          "id": "ch01_s07",
+          "text": "والسر الأقوى: اطلب من Gemini تقسيم السكريبت إلى مشاهد بالثانية، مع وصف حركة كل بطاقة وزاوية الكاميرا.",
+          "startMs": 42591.1,
+          "endMs": 51253.1,
+          "durationMs": 8662.0,
+          "startFrame": 1278,
+          "endFrame": 1538,
+          "wordCount": 17
+        }
+      ]
+    },
+    {
+      "id": "CH.02",
+      "hudLabel": "CH.02 الصوت",
+      "title": "هندسة الصوت في Google AI Studio",
+      "startMs": 51573.1,
+      "endMs": 78304.6,
+      "visualEndMs": 78624.6,
+      "startFrame": 1547,
+      "endFrame": 2349,
+      "visualEndFrame": 2359,
+      "sentences": [
+        {
+          "id": "ch02_s01",
+          "text": "الخطوة الثانية: تحويل النص إلى صوت استوديو عبر Google AI Studio.",
+          "startMs": 51573.1,
+          "endMs": 57080.6,
+          "durationMs": 5507.5,
+          "startFrame": 1547,
+          "endFrame": 1712,
+          "wordCount": 11
+        },
+        {
+          "id": "ch02_s02",
+          "text": "خذ سكريبتك كما هو، اختر نبرة صوت عميقة وواثقة، واضبط الإيقاع ليكون سريعاً وحماسياً بلا وقفات مملة.",
+          "startMs": 57220.6,
+          "endMs": 66270.2,
+          "durationMs": 9049.6,
+          "startFrame": 1717,
+          "endFrame": 1988,
+          "wordCount": 17
+        },
+        {
+          "id": "ch02_s03",
+          "text": "بضغطة واحدة أو عبر الـ API تحصل على تعليق صوتي احترافي يتزامن بالملي ثانية… بدون مايكروفون وبدون أي اشتراك شهري.",
+          "startMs": 66410.2,
+          "endMs": 78304.6,
+          "durationMs": 11894.4,
+          "startFrame": 1992,
+          "endFrame": 2349,
+          "wordCount": 20
+        }
+      ]
+    },
+    {
+      "id": "CH.03",
+      "hudLabel": "CH.03 المونتاج",
+      "title": "الموشن والرندر السحابي في Google Antigravity",
+      "startMs": 78624.6,
+      "endMs": 116365.2,
+      "visualEndMs": 116685.2,
+      "startFrame": 2359,
+      "endFrame": 3491,
+      "visualEndFrame": 3501,
+      "sentences": [
+        {
+          "id": "ch03_s01",
+          "text": "الخطوة الثالثة والأقوى: بناء الموشن جرافيك والرندر السحابي عبر Google Antigravity.",
+          "startMs": 78624.6,
+          "endMs": 84607.8,
+          "durationMs": 5983.1,
+          "startFrame": 2359,
+          "endFrame": 2538,
+          "wordCount": 11
+        },
+        {
+          "id": "ch03_s02",
+          "text": "هنا يحدث السحر كله في السحابة بينما هاتفك بارد تماماً!",
+          "startMs": 84747.8,
+          "endMs": 89816.2,
+          "durationMs": 5068.5,
+          "startFrame": 2542,
+          "endFrame": 2694,
+          "wordCount": 10
+        },
+        {
+          "id": "ch03_s03",
+          "text": "أولاً: تسلّمه ملف هويتك مرة واحدة — ألوانك، خطك العربي، شعارك، ومفتاح الصوت — ليحفظ بصمتك دائماً.",
+          "startMs": 89956.2,
+          "endMs": 99418.1,
+          "durationMs": 9461.9,
+          "startFrame": 2699,
+          "endFrame": 2983,
+          "wordCount": 15
+        },
+        {
+          "id": "ch03_s04",
+          "text": "ثانياً: تلصق له البرومبت الهندسي من Gemini، فيكتب الكود بنفسه، يبني البطاقات بعمق ثلاثي الأبعاد، يركّب ترجمة الكاريوكي المتزامنة مع كل كلمة، ويدمج المؤثرات الصوتية ليخرج لك الفيديو جاهزاً بجودة كاملة.",
+          "startMs": 99558.1,
+          "endMs": 116365.2,
+          "durationMs": 16807.1,
+          "startFrame": 2987,
+          "endFrame": 3491,
+          "wordCount": 31
+        }
+      ]
+    },
+    {
+      "id": "CH.04",
+      "hudLabel": "CH.04 المراجعة",
+      "title": "فحص الجودة والتغليف بـ Gemini",
+      "startMs": 116685.2,
+      "endMs": 136899.6,
+      "visualEndMs": 137219.6,
+      "startFrame": 3501,
+      "endFrame": 4107,
+      "visualEndFrame": 4117,
+      "sentences": [
+        {
+          "id": "ch04_s01",
+          "text": "الخطوة الرابعة هي ما يفصل بين الهواة والمحترفين: المراجعة والتغليف مع Gemini.",
+          "startMs": 116685.2,
+          "endMs": 123378.1,
+          "durationMs": 6692.9,
+          "startFrame": 3501,
+          "endFrame": 3701,
+          "wordCount": 12
+        },
+        {
+          "id": "ch04_s02",
+          "text": "قبل أن تضغط نشر، اعرض عليه لقطات من الفيديو ليفحص اتصال الخط العربي، الهوامش الآمنة، وتباين الألوان.",
+          "startMs": 123518.1,
+          "endMs": 130733.6,
+          "durationMs": 7215.5,
+          "startFrame": 3706,
+          "endFrame": 3922,
+          "wordCount": 17
+        },
+        {
+          "id": "ch04_s03",
+          "text": "ثم اطلب منه فكرة غلاف تخطف العين، وعنواناً قوياً، ووصفاً متوافقاً مع الخوارزمية.",
+          "startMs": 130873.6,
+          "endMs": 136899.6,
+          "durationMs": 6026.0,
+          "startFrame": 3926,
+          "endFrame": 4107,
+          "wordCount": 13
+        }
+      ]
+    },
+    {
+      "id": "CH.05",
+      "hudLabel": "SYSTEM ابدأ الآن",
+      "title": "المنظومة الكاملة والذروة",
+      "startMs": 137219.6,
+      "endMs": 158901.6,
+      "visualEndMs": 160433.3,
+      "startFrame": 4117,
+      "endFrame": 4767,
+      "visualEndFrame": 4813,
+      "sentences": [
+        {
+          "id": "ch05_s01",
+          "text": "هذه هي المنظومة الذهبية الكاملة: Gemini للعقل والسكريبت والمراجعة، Google AI Studio للصوت، و Google Antigravity للموشن والرندر السحابي.",
+          "startMs": 137219.6,
+          "endMs": 147619.3,
+          "durationMs": 10399.7,
+          "startFrame": 4117,
+          "endFrame": 4429,
+          "wordCount": 18
+        },
+        {
+          "id": "ch05_s02",
+          "text": "من الفكرة إلى النشر، من هاتفك فقط، وبصفر دولار.",
+          "startMs": 147759.3,
+          "endMs": 151672.8,
+          "durationMs": 3913.5,
+          "startFrame": 4433,
+          "endFrame": 4550,
+          "wordCount": 9
+        },
+        {
+          "id": "ch05_s03",
+          "text": "احفظ الفيديو الآن لتعود إليه وقت التطبيق، وأرسله لصديقك الذي ما زال يؤجل البداية بحجة ضعف الإمكانيات.",
+          "startMs": 151812.8,
+          "endMs": 158901.6,
+          "durationMs": 7088.8,
+          "startFrame": 4554,
+          "endFrame": 4767,
+          "wordCount": 17
+        }
+      ]
+    }
+  ]
+}
